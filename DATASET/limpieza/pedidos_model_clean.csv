@@ -1,0 +1,404 @@
+id,solic,mail,lab,exter,ling,num_ani,time,total_time,doses,data_solic,data_inicio,data_forn,data_fim,lead_time_dias,tiempo_hasta_inicio_dias,anio_solic,mes_solic,dia_semana_solic
+2,Tania,tschepainski@gmail.com,Usuário Externo,x,Balb/c,2,dia,3,2,2014-09-22 13:17:31,2015-01-19 00:00:00,,2014-09-22 13:26:53,,118.0,2014,9,Monday
+6,Hálisson Tesseroli Miot,halissontm@gmail.com,LPEP,-,Swiss,4,mes,2,5,2014-09-24 18:28:20,2014-10-01 00:00:00,2014-10-06 18:16:56,2014-12-16 11:02:23,11.0,6.0,2014,9,Wednesday
+4,Tania,tschepainski@gmail.com,Usuário Externo,.,Balb/c,2,dia,2,2,2014-09-23 17:05:11,2015-01-01 00:00:00,,2014-09-23 17:05:57,,99.0,2014,9,Tuesday
+5,Claudemir de Souza,claudemir.s@tecpar.br,VIROMOL,-,Swiss,11,dia,30,5,2014-09-24 17:21:13,2014-10-10 00:00:00,2014-10-06 18:28:16,2015-01-23 18:23:09,12.0,15.0,2014,9,Wednesday
+7,Camila Oliveira,halissontm@gmail.com,LPEP,-,Balb/c,6,mes,2,5,2014-09-24 18:29:15,2014-10-01 00:00:00,2014-09-30 13:02:41,2014-12-16 11:02:25,5.0,6.0,2014,9,Wednesday
+8,Eloise P. G. Slompo,epgslompo@tecpar.br,LPEP,-,Swiss,3,mes,3,5,2014-09-26 19:56:40,2014-10-24 00:00:00,2014-09-29 19:21:29,2014-12-03 12:23:33,2.0,27.0,2014,9,Friday
+9,Phileno,tschepainski@gmail.com,Usuário Externo,UEL,Swiss,25,mes,2,3,2014-09-29 13:33:14,2014-10-07 00:00:00,2014-10-01 17:33:31,2014-10-01 17:33:31,2.0,7.0,2014,9,Monday
+10,Phileno,tschepainski@gmail.com,Usuário Externo,UEL,Balb/c,120,dia,40,12,2014-09-29 19:27:01,2014-12-01 00:00:00,2014-10-01 17:51:45,2014-10-01 17:51:45,1.0,62.0,2014,9,Monday
+24,Fabíola Barbieri Holetz,biaholetz@gmail.com,LABREG,-,Swiss,2,dia,2,0,2014-11-25 19:23:08,2014-11-28 05:00:00,2014-12-03 12:14:51,2015-01-23 18:29:01,7.0,2.0,2014,11,Tuesday
+12,Phileno,tschepainski@gmail.com,Usuário Externo,UEL,C57BL06WT,120,dia,12,2,2014-10-01 18:14:28,2014-10-08 00:00:00,2014-10-01 18:37:50,2014-10-01 18:37:50,0.0,6.0,2014,10,Wednesday
+13,Tania,tschepainski@gmail.com,Usuário Externo,ICC,Balb/c,8,dia,2,5,2014-10-07 18:21:05,2015-01-17 00:00:00,,2014-11-05 13:18:19,,101.0,2014,10,Tuesday
+14,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,LPEP,Balb/c,10,dia,1,1,2014-10-13 21:03:48,2014-10-25 00:00:00,2014-10-21 17:29:55,2014-10-21 17:29:55,7.0,11.0,2014,10,Monday
+15,HELISA HELENA WIPPEL,helisa.wippel@hotmail.com,VIROMOL,-,Swiss,3,mes,2,5,2014-10-30 23:46:19,2014-11-03 00:00:00,,2014-11-03 13:25:36,,3.0,2014,10,Thursday
+16,Hálisson Tesseroli Miot,halissontm@gmail.com,LABREG,-,Swiss,4,mes,2,5,2014-10-31 19:59:37,2014-11-17 00:00:00,2014-11-05 17:26:47,2014-12-16 11:03:15,4.0,16.0,2014,10,Friday
+17,HELISA HELENA WIPPEL,helisa.wippel@hotmail.com,LABREG,-,Swiss,3,mes,2,5,2014-11-01 01:38:55,2014-11-03 00:00:00,2014-11-05 17:04:48,2015-01-23 18:25:31,4.0,1.0,2014,11,Saturday
+18,HELISA HELENA WIPPEL,helisa.wippel@hotmail.com,LABREG,-,Balb/c,2,mes,2,5,2014-11-01 01:39:45,2014-11-03 00:00:00,2014-11-05 17:09:11,2015-01-23 18:25:41,4.0,1.0,2014,11,Saturday
+19,Giovanny mazzarotto,mazzarotto@tecpar.br,Usuário Externo,biotério,S129WT,18,dia,21,1,2014-11-11 16:55:32,2014-11-11 05:00:00,2014-11-11 17:07:56,2014-11-11 17:07:56,0.0,-1.0,2014,11,Tuesday
+20,Giovanny mazzarotto,mazzarotto@tecpar.br,Usuário Externo,Biotério,S129KO,18,dia,21,1,2014-11-11 17:02:26,2014-11-11 05:00:00,2014-11-11 17:12:23,2014-11-11 17:12:23,0.0,-1.0,2014,11,Tuesday
+21,Lia Carolina Almeida Soares de Medeiros,liacasm@gmail.com,LBL,-,Balb/c,3,mes,4,5,2014-11-12 17:53:38,2014-12-08 05:00:00,2014-12-03 12:13:17,2015-03-30 18:16:04,20.0,25.0,2014,11,Wednesday
+22,Beatriz Santana Borges,liacasm@gmail.com,LBL,-,Balb/c,3,mes,4,5,2014-11-12 17:55:03,2014-12-08 05:00:00,2014-12-03 12:20:02,2015-03-30 18:16:09,20.0,25.0,2014,11,Wednesday
+23,Jaqueline de Oliveira Rosa,liacasm@gmail.com,LBL,-,Balb/c,3,mes,4,5,2014-11-12 17:55:56,2014-12-08 05:00:00,2014-12-03 12:20:19,2015-03-30 18:16:15,20.0,25.0,2014,11,Wednesday
+25,Wander Pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,UEL,Swiss,38,dia,1,0,2014-12-08 18:09:17,2014-12-13 05:00:00,2014-12-11 18:03:27,2014-12-11 18:03:27,2.0,4.0,2014,12,Monday
+26,Wander Pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,UEL,C57BL06WT,46,dia,1,0,2014-12-08 18:10:30,2014-12-13 05:00:00,2014-12-11 18:13:22,2014-12-11 18:13:22,3.0,4.0,2014,12,Monday
+27,Wander Pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,UEL,Balb/c,77,dia,1,0,2014-12-08 18:11:37,2014-12-13 05:00:00,2014-12-16 16:36:34,2014-12-16 16:36:34,7.0,4.0,2014,12,Monday
+28,Fabíola Barbieri Holetz,biaholetz@gmail.com,LABREG,-,Swiss,8,dia,1,0,2014-12-09 13:35:39,2014-12-09 05:00:00,,2015-01-07 16:41:40,,-1.0,2014,12,Tuesday
+34,Wilian Correa de Macedo,wilan.macedo23@gmail.com,LABGEN,-,Balb/c,6,mes,3,4,2015-02-12 14:03:24,2015-02-16 05:00:00,,2015-02-12 14:05:05,,3.0,2015,2,Thursday
+31,Stenio Perdigão Fragoso,sfragoso@fiocruz.br,BIOMOLTRIP,-,Balb/c,5,mes,2,4,2015-02-06 16:47:52,2015-02-09 05:00:00,2015-02-10 11:14:28,2015-06-19 14:12:08,3.0,2.0,2015,2,Friday
+32,Guilherme,gfsilveira@gmail.com,Usuário Externo,Teste,Balb/c,1,mes,1,1,2015-02-10 10:19:29,2016-01-01 05:00:00,2015-02-12 09:48:04,2015-02-12 09:48:04,1.0,324.0,2015,2,Tuesday
+33,Guilherme,gfsilveira@gmail.com,Usuário Externo,Teste,Balb/c,1,dia,1,1,2015-02-10 10:24:40,2016-01-01 05:00:00,,2015-02-19 17:58:46,,324.0,2015,2,Tuesday
+35,Wilian Correa de Macedo,wilan.macedo23@gmail.com,LABGEN,-,Balb/c,6,mes,3,4,2015-02-12 14:04:05,2015-02-16 05:00:00,2015-02-13 12:03:49,2015-06-19 14:12:09,0.0,3.0,2015,2,Thursday
+36,wander pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,Universidade Estadual de Londrina,Balb/c,58,dia,30,1,2015-02-21 13:38:47,2015-03-01 05:00:00,2015-03-30 16:40:45,2015-03-30 16:40:45,37.0,7.0,2015,2,Saturday
+37,wander pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,Universidade Estadual de Londrina,C57BL06WT,36,dia,30,1,2015-02-21 13:39:51,2015-03-01 05:00:00,2015-03-30 16:33:46,2015-03-30 16:33:46,37.0,7.0,2015,2,Saturday
+38,Guilherme,guilherme.silveira@fiocruz.br,Usuário Externo,Teste,Balb/c,1,dia,1,1,2015-02-23 17:42:14,2016-01-01 05:00:00,,2015-02-23 18:02:11,,311.0,2015,2,Monday
+39,Guilherme,gfsilveira@gmail.com,VIROMOL,-,Balb/c,1,mes,1,1,2015-02-23 17:50:47,2016-01-01 05:00:00,2015-02-23 18:12:46,2015-03-06 13:36:27,0.0,311.0,2015,2,Monday
+40,Guilherme,gsilveira@tecpar.br,VIROMOL,-,Balb/c,1,dia,2,1,2015-02-23 17:53:58,2016-01-01 05:00:00,2015-03-10 16:54:17,2015-03-16 16:50:49,14.0,311.0,2015,2,Monday
+41,Henrique preti,hpreti@gmail.com,LABGEN,-,Balb/c,6,dia,75,4,2015-02-24 18:57:14,2015-03-01 05:00:00,2015-02-25 13:39:00,2015-06-19 14:12:09,0.0,4.0,2015,2,Tuesday
+42,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,BIOVET,Balb/c,3,mes,3,5,2015-02-24 20:10:21,2015-02-27 05:00:00,2015-02-25 13:49:09,2015-02-25 13:49:09,0.0,2.0,2015,2,Tuesday
+43,Lia Carolina Almeida Soares de Medeiros,liacasm@gmail.com,LBL,-,Balb/c,3,mes,3,5,2015-03-05 12:33:08,2015-03-06 05:00:00,2015-03-05 13:11:34,2015-12-16 17:01:09,0.0,0.0,2015,3,Thursday
+44,Beatriz Santana Borges,liacasm@gmail.com,LBL,-,Balb/c,3,mes,3,5,2015-03-05 12:33:51,2015-03-06 05:00:00,2015-03-05 13:11:35,2015-06-19 14:12:11,0.0,0.0,2015,3,Thursday
+45,Jaqueline de Oliveira Rosa,liacasm@gmail.com,LBL,-,Balb/c,3,mes,3,5,2015-03-05 12:34:33,2015-03-06 05:00:00,2015-03-05 13:11:35,2015-12-16 17:01:12,0.0,0.0,2015,3,Thursday
+46,Halisson Miot,halissontm@gmail.com,LABREG,-,Swiss,4,mes,2,4,2015-03-07 18:44:44,2015-03-09 04:00:00,2015-03-09 13:06:55,2015-03-09 16:27:19,1.0,1.0,2015,3,Saturday
+47,MAX,taniars@tecpar.br,Usuário Externo,UFPR,Balb/c,6,dia,1,2,2015-03-18 17:08:20,2015-03-18 04:00:00,2015-03-18 17:19:21,2015-03-18 17:19:21,0.0,-1.0,2015,3,Wednesday
+48,Lia Carolina Almeida Soares de Medeiros,liacasm@gmail.com,LBL,-,Balb/c,3,mes,3,5,2015-03-18 17:56:31,2015-03-20 04:00:00,2015-03-27 13:22:34,2015-12-16 17:01:12,8.0,1.0,2015,3,Wednesday
+49,Helisa Helena,helisa.wippel@hotmail.com,LABREG,-,Balb/c,4,mes,2,5,2015-03-27 17:31:34,2015-04-01 04:00:00,2015-03-30 18:04:50,2015-06-19 14:12:14,3.0,4.0,2015,3,Friday
+50,Felipe Jansen Rabello,felipe.jansen@yahoo.com.br,BIOMOLTRIP,-,Swiss,12,mes,2,4,2015-03-30 19:59:16,2015-04-02 04:00:00,2015-03-31 13:39:28,2015-06-19 14:12:13,0.0,2.0,2015,3,Monday
+51,Letusa Albrecht,letusaa@gmail.com,LABREG,-,Balb/c,6,dia,10,1,2015-04-06 15:06:51,2015-04-08 04:00:00,2015-04-07 16:23:51,2015-12-16 17:01:12,1.0,1.0,2015,4,Monday
+52,Max Ingberman,maxebb@gmail.com,Usuário Externo,UFPR,Balb/c,3,mes,3,4,2015-05-01 15:39:00,2015-05-05 04:00:00,2015-05-04 19:39:13,2015-05-04 19:39:13,3.0,3.0,2015,5,Friday
+53,Kelly,taniars@tecpar.br,VIROMOL,-,Balb/c,2,dia,1,0,2015-05-05 18:52:07,2015-05-05 04:00:00,2015-05-05 19:00:23,2015-05-05 19:03:49,0.0,-1.0,2015,5,Tuesday
+54,Kelly,taniars@tecpar.br,Usuário Externo,Viromol,C57BL06WT,2,dia,1,1,2015-05-05 19:38:06,2015-05-05 04:00:00,2015-05-05 19:40:21,2015-05-05 19:40:21,0.0,-1.0,2015,5,Tuesday
+55,Wander,wanderpavanelli@yahoo.com.br,Usuário Externo,Universidade Estadual de Londrina,Balb/c,16,dia,1,1,2015-05-06 14:22:44,2015-05-06 04:00:00,2015-05-06 14:27:56,2015-05-06 14:27:56,0.0,-1.0,2015,5,Wednesday
+56,Wander,wanderpavanelli@yahoo.com.br,Usuário Externo,Universidade Estadual de Londrina,C57BL06WT,25,dia,1,1,2015-05-06 14:24:07,2015-05-06 04:00:00,2015-05-06 14:30:29,2015-05-06 14:30:29,0.0,-1.0,2015,5,Wednesday
+57,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Viromol ICC,S129KO,1,dia,0,0,2015-05-06 18:21:31,2015-05-08 04:00:00,2015-05-20 11:49:34,2015-05-20 11:49:34,13.0,1.0,2015,5,Wednesday
+58,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Viromol ICC,S129WT,1,dia,0,0,2015-05-06 18:22:25,2015-05-08 04:00:00,2015-05-20 11:49:35,2015-05-20 11:49:35,13.0,1.0,2015,5,Wednesday
+59,HELISA HELENA WIPPEL,helisa.wippel@hotmail.com,LABREG,-,Swiss,3,mes,2,3,2015-05-14 13:05:08,2015-05-15 04:00:00,2015-05-14 18:56:53,2015-07-02 17:47:05,0.0,0.0,2015,5,Thursday
+60,giovanny mazzarotto,mazzarotto@tecpar.br,LABGEN,-,Swiss,1,dia,1,0,2015-05-26 17:10:08,2015-05-24 04:00:00,2015-05-26 17:14:06,2015-05-26 17:15:08,0.0,-3.0,2015,5,Tuesday
+61,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Laboratorio de Virologia Molecular - ICC - Fiocruz,S129KO,1,dia,0,0,2015-05-27 16:21:40,2015-05-29 04:00:00,2015-06-18 16:07:21,2015-06-18 16:07:21,21.0,1.0,2015,5,Wednesday
+62,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Laboratorio de Virologia Molecular - ICC - Fiocruz,S129WT,1,dia,0,0,2015-05-27 16:22:29,2015-05-29 04:00:00,2015-06-19 13:57:26,2015-06-19 13:57:26,22.0,1.0,2015,5,Wednesday
+63,Wander Pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,Universidade Estadual de Londrina-UEL,Balb/c,140,dia,30,1,2015-06-01 11:43:58,2015-07-20 04:00:00,2015-08-10 16:19:44,2015-08-10 16:19:44,70.0,48.0,2015,6,Monday
+64,Wander Pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,Universidade Estadual de Londrina-UEL,C57BL06WT,45,dia,30,1,2015-06-01 14:31:49,2015-07-15 04:00:00,2015-08-10 17:35:28,2015-08-10 17:35:28,70.0,43.0,2015,6,Monday
+65,Rafael Luis Kessler,kessler@tecpar.br,LABGEN,-,Swiss,20,mes,1,0,2015-06-15 05:37:04,2015-06-15 04:00:00,2015-06-19 14:29:50,2015-09-23 13:00:52,4.0,-1.0,2015,6,Monday
+66,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Viromol ICC,S129KO,6,dia,2,1,2015-06-26 13:27:05,2015-06-26 04:00:00,2015-06-26 18:10:06,2015-06-26 18:10:06,0.0,-1.0,2015,6,Friday
+67,Taissa Ricciardi Jorge,taissarj@gmail.com,Usuário Externo,ViroMol,Balb/c,3,dia,70,5,2015-06-30 13:59:22,2015-07-02 04:00:00,2015-07-01 17:39:53,2015-07-01 17:39:53,1.0,1.0,2015,6,Tuesday
+68,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Laboratorio de Virologia Molecular - ICC - Fiocruz,S129KO,2,dia,0,0,2015-07-14 16:11:20,2015-07-14 04:00:00,2015-07-14 19:17:03,2015-07-14 19:17:03,0.0,-1.0,2015,7,Tuesday
+69,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Laboratorio de Virologia Molecular - ICC - Fiocruz,S129KO,2,dia,0,0,2015-07-14 16:11:24,2015-07-14 04:00:00,2015-08-07 17:01:38,2015-08-07 17:01:38,24.0,-1.0,2015,7,Tuesday
+70,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Laboratorio de Virologia Molecular - ICC - Fiocruz,S129KO,2,dia,0,0,2015-07-14 16:11:28,2015-07-14 04:00:00,2015-08-07 17:01:40,2015-08-07 17:01:40,24.0,-1.0,2015,7,Tuesday
+71,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Laboratorio de Virologia Molecular - ICC - Fiocruz,S129KO,2,dia,0,0,2015-07-14 16:11:30,2015-07-14 04:00:00,2015-08-07 17:01:43,2015-08-07 17:01:43,24.0,-1.0,2015,7,Tuesday
+72,Felipe Jansen Rabello,felipe.jansen@yahoo.com.br,BIOMOLTRIP,-,Swiss,7,mes,2,4,2015-07-24 20:10:28,2015-07-27 04:00:00,2015-07-29 00:44:19,2015-12-16 17:01:05,4.0,2.0,2015,7,Friday
+73,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Viromol ICC,S129KO,2,dia,0,0,2015-07-31 18:29:00,2015-08-03 04:00:00,2015-07-31 21:02:11,2015-07-31 21:02:11,0.0,2.0,2015,7,Friday
+74,Rosiane Valeriano,zane.valeriano@hotmail.com,LABREG,-,Balb/c,5,dia,1,1,2015-08-03 12:16:29,2015-08-05 04:00:00,2015-08-04 12:04:56,2015-10-01 18:23:26,0.0,1.0,2015,8,Monday
+75,Beatriz Gomes Guimarães,beatriz.guimaraes@fiocruz.br,LPEP,-,Swiss,8,mes,2,5,2015-08-12 18:22:54,2015-08-26 04:00:00,2015-08-24 13:45:11,2016-03-23 19:13:34,11.0,13.0,2015,8,Wednesday
+76,Ana Luiza Pamplona Mosimann,taniars@tecpar.br,Usuário Externo,Virologia,Balb/c,4,mes,2,4,2015-08-13 13:21:39,2015-08-12 04:00:00,2015-08-13 14:25:38,2015-08-13 14:25:38,0.0,-2.0,2015,8,Thursday
+77,Felipe Jansen Rabello,felipe.jansen@yahoo.com.br,BIOMOLTRIP,-,Balb/c,6,mes,3,4,2015-08-20 05:01:51,2015-08-21 04:00:00,2015-08-20 17:23:46,2015-12-16 17:01:11,0.0,0.0,2015,8,Thursday
+78,Beatriz Gomes Guimarães,beatriz.guimaraes@fiocruz.br,LPEP,-,Swiss,1,mes,2,5,2015-08-21 11:52:20,2015-08-26 04:00:00,2015-08-24 13:48:34,2015-12-16 17:01:12,3.0,4.0,2015,8,Friday
+79,Silvio Zanata,gio.mazzarotto@gmail.com,Usuário Externo,UFPR,Balb/c,42,dia,0,1,2015-09-04 17:34:41,2015-09-03 04:00:00,2015-09-04 17:36:52,2015-09-04 17:36:52,0.0,-2.0,2015,9,Friday
+80,,,,-,,0,,0,0,2015-09-07 10:02:15,,,2015-09-11 23:15:28,,,2015,9,Monday
+81,,,,-,,0,,0,0,2015-09-11 04:13:50,,,2015-09-11 23:16:13,,,2015,9,Friday
+82,,,,-,,0,,0,0,2015-09-11 04:51:05,,,2015-09-11 23:17:35,,,2015,9,Friday
+83,Guilherme,gfsilveira@gmail.com,Usuário Externo,Teste,Balb/c,1,dia,1,1,2015-09-11 23:19:13,2016-01-01 05:00:00,,2015-09-15 12:14:21,,111.0,2015,9,Friday
+84,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Laboratorio de Virologia Molecular - ICC - Fiocruz,S129KO,9,dia,3,1,2015-09-17 16:34:28,2015-09-18 04:00:00,2015-09-18 18:37:55,2015-09-18 18:37:55,1.0,0.0,2015,9,Thursday
+85,HELISA HELENA WIPPEL,helisa.wippel@hotmail.com,LABREG,-,Balb/c,2,mes,2,3,2015-09-18 16:53:59,2015-09-21 04:00:00,2015-09-23 12:58:44,2015-11-24 16:00:28,4.0,2.0,2015,9,Friday
+86,HELISA HELENA WIPPEL,helisa.wippel@hotmail.com,LABREG,-,Balb/c,2,mes,2,3,2015-09-18 16:57:54,2015-09-21 04:00:00,2015-09-23 12:59:10,2015-11-24 16:00:30,4.0,2.0,2015,9,Friday
+87,Tania,taniarsbio@gmail.com,Usuário Externo,ICC - teste,Balb/c,1,dia,1,1,2015-09-24 13:04:20,2016-01-01 05:00:00,,2015-09-30 17:59:17,,98.0,2015,9,Thursday
+88,Alexandre Haruo Inoue,haruobiomed@gmail.com,LABREG,-,Balb/c,15,dia,45,4,2015-09-30 02:30:01,2015-10-05 04:00:00,2015-10-01 18:14:56,2016-03-23 17:58:56,1.0,5.0,2015,9,Wednesday
+89,Guilherme,gfsilveira@gmail.com,Usuário Externo,wded,Balb/c,2,dia,2,2,2015-10-01 17:22:03,2016-02-01 05:00:00,,2015-10-01 17:22:55,,122.0,2015,10,Thursday
+90,Wander Pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,Universidade Estadual de Londrina-UEL,Balb/c,50,dia,30,1,2015-10-08 11:40:27,2015-11-01 04:00:00,2015-10-20 15:36:33,2015-10-20 15:36:33,12.0,23.0,2015,10,Thursday
+91,,,,-,,0,,0,0,2015-10-22 05:11:41,,,2015-10-23 16:20:25,,,2015,10,Thursday
+92,Sidney Junior Zulkievicz,sidneyjuniorzulk@hotmail.com,BIOMOLTRIP,-,Swiss,3,mes,2,3,2015-10-23 15:59:48,2015-10-28 04:00:00,2015-10-27 10:55:10,2016-03-23 17:58:58,3.0,4.0,2015,10,Friday
+93,Guilherme,gfsilveira@gmail.com,Usuário Externo,Lab Test,Balb/c,2,dia,2,2,2015-10-30 13:42:56,2016-01-01 05:00:00,,2015-11-18 10:34:19,,62.0,2015,10,Friday
+94,Guilherme,gfsilveira@gmail.com,Usuário Externo,Test exter,Balb/c,2,dia,2,2,2015-10-30 14:24:25,2016-02-01 05:00:00,,2015-11-18 10:35:00,,93.0,2015,10,Friday
+95,,,,-,,0,,0,0,2015-11-11 18:00:22,,,2015-11-18 10:35:43,,,2015,11,Wednesday
+96,Leticia Adejani Laibida,leticia_laibida@yahoo.com.br,BIOMOLTRIP,-,Balb/c,4,mes,2,4,2015-11-13 11:59:30,2015-11-25 05:00:00,2015-11-19 13:26:29,2015-12-16 17:01:14,6.0,11.0,2015,11,Friday
+97,Rafael Luis Kessler,kessler@tecpar.br,LABGEN,-,Swiss,2,dia,3,0,2015-11-13 16:39:38,2015-11-13 05:00:00,,2015-11-20 16:43:38,,-1.0,2015,11,Friday
+98,Camila Zanluca,taniars@tecpar.br,Usuário Externo,Viromol,Balb/c,4,dia,20,3,2015-12-15 18:10:42,2015-12-15 05:00:00,2015-12-15 18:13:21,2015-12-15 18:13:21,0.0,-1.0,2015,12,Tuesday
+99,Wander Pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,Universidade Estadual de Londrina-UEL,C57BL06WT,65,dia,40,1,2015-12-21 11:01:42,2016-02-01 05:00:00,,2016-02-22 11:44:13,,41.0,2015,12,Monday
+100,Wander Pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,Universidade Estadual de Londrina-UEL,Balb/c,80,dia,40,1,2015-12-21 11:02:36,2016-02-01 05:00:00,,2016-02-22 11:44:32,,41.0,2015,12,Monday
+101,Eduardo alexandre Loth,ealoth@hotmail.com,Usuário Externo,Universidade Estadual do Oeste do Paraná,Balb/c,36,dia,15,1,2016-01-18 10:57:32,2016-03-23 04:00:00,,2016-02-12 16:32:37,,64.0,2016,1,Monday
+102,Matheus Gonçalves Severo,msevero@tecpar.br,LABGEN,-,Swiss,5,dia,40,5,2016-01-21 19:36:33,2016-01-25 05:00:00,2016-02-12 16:23:42,2016-03-23 18:40:32,21.0,3.0,2016,1,Thursday
+103,Eloise Pavão Guerra Slompo,eloguerra@gmail.com,LABREG,-,Swiss,3,mes,3,5,2016-01-26 12:48:17,2016-02-01 05:00:00,2016-02-12 16:29:54,2016-04-14 11:38:49,17.0,5.0,2016,1,Tuesday
+104,,,,-,,0,,0,0,2016-01-29 08:08:57,,,2016-02-02 16:11:03,,,2016,1,Friday
+105,,,,-,,0,,0,0,2016-01-29 16:10:56,,,2016-02-02 16:11:56,,,2016,1,Friday
+106,diogo kuczera,dikuczera@gmail.com,Usuário Externo,Laboratorio de Virologia Molecular - ICC - Fiocruz,Balb/c,2,dia,1,0,2016-02-01 17:25:34,2016-02-05 05:00:00,2016-02-12 16:25:19,2016-02-12 16:25:19,10.0,3.0,2016,2,Monday
+107,Camila Sayuri Tominaga da Cunha,sayuri_camila@hotmail.com,LABREG,-,Balb/c,6,mes,2,4,2016-02-02 18:32:02,2016-02-05 05:00:00,2016-02-12 15:31:14,2016-03-23 19:11:13,9.0,2.0,2016,2,Tuesday
+108,Leticia Adejani Laibida,leticia_laibida@yahoo.com.br,BIOMOLTRIP,-,Balb/c,1,dia,1,0,2016-02-10 15:40:43,2016-02-11 05:00:00,2016-02-17 18:26:11,2016-03-30 18:22:40,7.0,0.0,2016,2,Wednesday
+109,Camila Sayuri Tominaga da Cunha,sayuri_camila@hotmail.com,LABREG,-,Balb/c,3,mes,2,4,2016-02-12 13:07:49,2016-02-12 05:00:00,2016-02-12 15:25:36,2016-03-23 19:11:11,0.0,-1.0,2016,2,Friday
+110,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,Universidade Federal de Santa Catarina,C57BL06WT,13,dia,0,0,2016-02-15 11:37:13,2016-02-17 05:00:00,2016-02-17 18:20:32,2016-02-17 18:20:32,2.0,1.0,2016,2,Monday
+111,Camila Sayuri Tominaga da Cunha,sayuri_camila@hotmail.com,LABREG,-,Balb/c,3,mes,2,4,2016-02-15 16:29:18,2016-02-17 05:00:00,2016-02-17 18:22:39,2016-03-23 19:11:15,2.0,1.0,2016,2,Monday
+112,Sheila Cristina Nardelli,sheila.nardelli@fiocruz.br,LABREG,-,Balb/c,4,dia,45,3,2016-02-19 17:56:55,2016-02-29 05:00:00,2016-04-27 11:20:23,2016-07-11 16:46:42,67.0,9.0,2016,2,Friday
+113,Camila Sayuri Tominaga da Cunha,sayuri_camila@hotmail.com,LABREG,-,Balb/c,3,mes,2,4,2016-02-22 03:40:03,2016-02-22 05:00:00,2016-03-03 13:06:36,2016-04-26 19:44:43,10.0,0.0,2016,2,Monday
+114,Rosiane Valeriano,zane.valeriano@hotmail.com,LABREG,-,Balb/c,4,mes,1,4,2016-02-23 12:37:47,2016-02-25 05:00:00,2016-03-03 13:06:34,2016-04-26 19:44:40,9.0,1.0,2016,2,Tuesday
+115,Jimena Ferreira da Costa,virtualjimena5151@hotmail.com,LABREG,-,Balb/c,6,mes,2,4,2016-02-26 19:34:35,2016-03-04 05:00:00,2016-02-29 16:53:21,2016-02-29 17:26:30,2.0,6.0,2016,2,Friday
+116,Leticia Adejani Laibida,leticia_laibida@yahoo.com.br,BIOMOLTRIP,-,Balb/c,3,mes,2,4,2016-02-26 19:48:12,2016-03-02 05:00:00,2016-02-29 17:29:14,2016-03-02 17:56:15,2.0,4.0,2016,2,Friday
+117,Lia Medeiros,liacasm@gmail.com,BIOMOLTRIP,-,Balb/c,3,mes,3,5,2016-03-03 15:35:13,2016-03-11 05:00:00,2016-03-03 17:08:05,2016-07-11 16:46:42,0.0,7.0,2016,3,Thursday
+118,Rosiane Valeriano,zane.valeriano@hotmail.com,LABREG,-,Balb/c,8,mes,1,4,2016-03-14 19:04:16,2016-03-18 04:00:00,,2016-04-08 19:13:54,,3.0,2016,3,Monday
+119,Fabiola Barbieri Holetz,biaholetz@gmail.com,LABREG,-,Swiss,3,dia,40,4,2016-03-21 18:44:01,2016-03-28 04:00:00,2016-04-07 14:53:30,2016-07-15 13:27:10,16.0,6.0,2016,3,Monday
+120,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,UFPR,Balb/c,7,dia,1,0,2016-03-24 13:27:59,2016-03-31 04:00:00,2016-03-30 18:13:35,2016-03-30 18:13:35,6.0,6.0,2016,3,Thursday
+121,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,UFSC,C57BL06WT,1,dia,1,0,2016-03-24 13:30:16,2016-04-04 04:00:00,2016-03-24 19:30:05,2016-03-24 19:30:05,0.0,10.0,2016,3,Thursday
+122,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,UFSC,Balb/c,1,dia,1,0,2016-03-24 13:31:10,2016-04-04 04:00:00,2016-03-24 19:37:51,2016-03-24 19:37:51,0.0,10.0,2016,3,Thursday
+123,Giovanny Mazzarotto,mazzarotto@tecpar.br,Usuário Externo,Lab viromol,Balb/c,4,dia,1,5,2016-03-24 18:37:00,2016-03-24 04:00:00,2016-03-24 19:26:53,2016-03-24 19:26:53,0.0,-1.0,2016,3,Thursday
+124,Camila Oliveira Antes,mi.quati@gmail.com,LABREG,-,Swiss,6,dia,75,4,2016-03-28 22:14:38,2016-04-04 04:00:00,2016-04-07 15:06:28,2016-06-16 10:58:05,9.0,6.0,2016,3,Monday
+125,Jimena Ferreira da Costa,virtualjimena5151@hotmail.com,LABREG,-,Balb/c,6,mes,2,4,2016-03-29 12:59:33,2016-04-04 04:00:00,2016-03-31 11:40:14,2016-04-08 16:27:37,1.0,5.0,2016,3,Tuesday
+126,Jimena Ferreira da Costa,virtualjimena5151@hotmail.com,LABREG,-,Balb/c,6,mes,2,4,2016-04-08 16:30:39,2016-04-08 04:00:00,,2016-04-11 19:19:27,,-1.0,2016,4,Friday
+127,Jimena Ferreira da Costa,virtualjimena5151@gmail.com,LABREG,-,Balb/c,9,mes,2,4,2016-04-08 16:44:01,2016-04-11 04:00:00,2016-04-12 18:09:26,2016-06-01 17:49:07,4.0,2.0,2016,4,Friday
+128,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,Universidade Federal de Santa Catarina,Balb/c,4,mes,2,5,2016-04-08 18:38:19,2016-04-18 04:00:00,2016-04-11 11:41:47,2016-04-11 11:41:47,2.0,9.0,2016,4,Friday
+129,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,Universidade de São Paulo,Balb/c,4,mes,2,5,2016-04-12 17:51:32,2016-04-15 04:00:00,2016-04-15 12:55:39,2016-04-15 12:55:39,2.0,2.0,2016,4,Tuesday
+130,Max Ingberman,maxebb@gmail.com,Usuário Externo,UFPR,Balb/c,30,mes,3,4,2016-05-05 22:57:54,2016-05-25 04:00:00,2016-05-11 11:08:47,2016-05-11 11:08:47,5.0,19.0,2016,5,Thursday
+131,Daniela Parada Pavoni,dppavoni@fiocruz.br,LABGEN,-,Balb/c,6,mes,2,6,2016-05-16 18:05:53,2016-05-17 04:00:00,2016-05-17 17:54:33,2016-09-12 18:47:31,0.0,0.0,2016,5,Monday
+132,Daniela Parada Pavoni,dppavoni@fiocruz.br,LABGEN,-,Swiss,6,mes,2,6,2016-05-16 18:06:58,2016-05-17 04:00:00,2016-05-17 19:33:14,2017-02-03 17:48:41,1.0,0.0,2016,5,Monday
+133,Monica Visnieski Alcantara,monkabio@yahoo.com.br,Usuário Externo,UFPR,Swiss,2,dia,1,1,2016-05-19 17:42:18,2016-05-24 04:00:00,2016-05-24 16:57:32,2016-05-24 16:57:32,4.0,4.0,2016,5,Thursday
+134,Flavia Souza Morini,bioflavia@gmail.com,LPEP,-,Balb/c,5,mes,2,4,2016-05-31 19:39:07,2016-06-06 04:00:00,2016-06-01 13:56:12,2016-08-08 12:11:43,0.0,5.0,2016,5,Tuesday
+135,Wander Pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,UEL,Swiss,32,dia,1,1,2016-06-01 01:13:06,2016-06-01 04:00:00,2016-06-01 13:25:05,2016-06-01 13:25:05,0.0,0.0,2016,6,Wednesday
+136,Wander Pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,UEL,Balb/c,40,dia,1,1,2016-06-01 01:14:13,2016-06-01 04:00:00,2016-06-01 13:28:34,2016-06-01 13:28:34,0.0,0.0,2016,6,Wednesday
+137,Wander Pavanelli,wanderpavanelli@yahoo.com.br,Usuário Externo,UEL,C57BL06WT,40,dia,1,1,2016-06-01 01:15:34,2016-06-01 04:00:00,2016-06-01 13:32:32,2016-06-01 13:32:32,0.0,0.0,2016,6,Wednesday
+138,Guilherme F. Silveira,gfsilveira@gmail.com,Teste,-,Balb/c,1,dia,1,1,2016-06-08 13:26:07,2016-06-08 13:26:07,2016-06-16 18:28:25,2016-06-16 19:16:09,8.0,0.0,2016,6,Wednesday
+139,Camila Sayuri Tominaga da Cunha,sayuri_camila@hotmail.com,LABREG,-,Swiss,6,dia,45,4,2016-06-10 19:27:21,2016-06-18 04:00:00,,2017-02-03 17:48:42,,7.0,2016,6,Friday
+140,ROSIANE VALERIANO DA SILVA,zane.valeriano@hotmail.com,LABREG,-,Balb/c,6,dia,45,1,2016-06-14 00:01:24,2016-06-14 04:00:00,2016-06-28 19:45:38,2016-07-15 17:19:34,14.0,0.0,2016,6,Tuesday
+141,Guilherme F. Silveira,gfsilveira@gmail.com,Usuário Externo,Teste BioterC,Balb/c,1,dia,1,1,2016-06-27 14:49:36,2016-01-01 02:00:00,2016-06-27 14:54:15,2016-06-27 14:54:15,0.0,-179.0,2016,6,Monday
+142,DAISY MARIA STROTTMANN,dmstrottmann@gmail.com,Usuário Externo,Viromol,Balb/c,4,mes,2,5,2016-06-28 19:10:31,2016-06-28 03:00:00,2016-06-28 19:49:17,2016-06-28 19:49:17,0.0,-1.0,2016,6,Tuesday
+143,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,Universidade Federal de Santa Catarina,Balb/c,4,mes,2,5,2016-06-30 16:39:07,2016-07-04 03:00:00,2016-07-05 14:18:18,2016-07-05 14:18:18,4.0,3.0,2016,6,Thursday
+144,Leonardo Foti,bkelly@fiocruz.br,Usuário Externo,ICC,Balb/c,2,dia,40,0,2016-07-01 10:22:15,2016-07-01 03:00:00,2016-07-01 10:30:58,2016-07-01 10:30:58,0.0,-1.0,2016,7,Friday
+145,Taissa,mazzarotto@fiocruz.br,Usuário Externo,Viromol,Balb/c,4,dia,40,0,2016-07-01 10:23:56,2016-07-01 03:00:00,2016-07-01 10:32:06,2016-07-01 10:32:06,0.0,-1.0,2016,7,Friday
+146,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,Universidade de São Paulo,Balb/c,4,mes,2,5,2016-07-04 16:48:54,2016-07-08 03:00:00,2016-07-08 11:34:03,2016-07-08 11:34:03,3.0,3.0,2016,7,Monday
+147,Guilherme Ferreira Silveira,gfsilveira@gmail.com,Usuário Externo,Teste BioterC,Balb/c,1,dia,1,1,2016-07-08 15:23:39,2017-01-19 02:00:00,2016-07-08 18:18:38,2016-07-08 18:18:38,0.0,194.0,2016,7,Friday
+148,Guilherme Ferreira Silveira,gfsilveira@gmail.com,Usuário Externo,Teste BioterC,Balb/c,1,dia,1,1,2016-07-08 15:38:25,2017-12-19 02:00:00,,2016-08-22 13:07:25,,528.0,2016,7,Friday
+149,Gisele Picchi,giselepicchi@gmail.com,BIOMOLTRIP,-,Swiss,6,mes,2,8,2016-07-13 19:53:13,2016-07-25 03:00:00,2016-07-14 19:07:01,2016-09-19 17:02:18,0.0,11.0,2016,7,Wednesday
+150,Pryscilla Fanini Wowk,pryscilla@wowk.com.br,Usuário Externo,UEL,C57BL06WT,50,dia,30,1,2016-07-15 19:44:41,2016-10-01 03:00:00,2016-10-26 10:16:28,2016-10-26 10:16:28,102.0,77.0,2016,7,Friday
+151,Camila Sayuri Tominaga da Cunha,sayuri_camila@hotmail.com,LABREG,-,Swiss,6,mes,2,3,2016-07-18 17:29:37,2016-07-19 03:00:00,2016-07-19 16:48:52,2016-09-19 17:00:24,0.0,0.0,2016,7,Monday
+152,Sheila Nardelli/ Caroline de Moraes,carol.moraes.siqueira@gmail.com,Usuário Externo,Lab Reg,Swiss,3,dia,45,4,2016-07-25 18:00:44,2016-08-01 03:00:00,2016-07-27 15:35:26,2016-07-27 15:35:26,1.0,6.0,2016,7,Monday
+153,Phileno Pinge,pingefilho@uel.br,Usuário Externo,UEL,S129WT,57,dia,0,0,2016-08-02 18:22:33,2016-08-05 03:00:00,2016-08-05 13:18:11,2016-08-05 13:18:11,2.0,2.0,2016,8,Tuesday
+154,Rosiane,zane.valeriano@hotmail.com,LABREG,-,Balb/c,6,dia,45,1,2016-08-18 18:16:15,2016-09-30 03:00:00,2016-10-14 11:14:14,2016-11-01 16:45:14,56.0,42.0,2016,8,Thursday
+155,Augusto S P Ramos,aspramos@fiocruz.br,BIOMOLTRIP,-,Swiss,4,dia,56,5,2016-08-22 18:06:14,2016-09-01 03:00:00,2016-09-01 16:49:08,2016-12-12 12:00:16,9.0,9.0,2016,8,Monday
+156,Jaqueline de Oliveira Rosa,jaquedeoliveirarosa@gmail.com,BIOMOLTRIP,-,Balb/c,9,mes,2,4,2016-08-31 16:51:39,2016-09-15 03:00:00,2016-09-02 17:22:12,2016-09-02 17:23:29,2.0,14.0,2016,8,Wednesday
+157,Beatriz Guimarães,beatriz.guimaraes@fiocruz.br,LPEP,-,Swiss,4,mes,2,4,2016-09-01 16:27:52,2016-09-15 03:00:00,2016-09-06 11:42:06,2016-11-10 10:14:00,4.0,13.0,2016,9,Thursday
+158,Jaqueline,susiane.piovezan@gmail.com,BIOMOLTRIP,-,Swiss,9,mes,2,5,2016-09-02 17:27:14,2016-09-15 03:00:00,2016-09-06 11:24:12,2016-11-18 15:13:43,3.0,12.0,2016,9,Friday
+159,Pryscilla Fanini Wowk,pryscilla@wowk.com.br,Usuário Externo,Viromol,Balb/c,3,mes,2,2,2016-09-05 14:19:21,2016-09-06 03:00:00,2016-09-06 17:16:03,2016-09-06 17:16:03,1.0,0.0,2016,9,Monday
+160,Pryscilla Fanini Wowk,pryscilla@wowk.com.br,Usuário Externo,Viromol,Balb/c,3,mes,2,2,2016-09-05 14:19:22,2016-09-06 03:00:00,,2016-09-06 16:33:55,,0.0,2016,9,Monday
+161,claudia maria do nascimento moreira,claudiamnm@gmail.com,BIOMOLTRIP,-,Swiss,3,mes,2,4,2016-09-15 16:37:46,2016-09-19 03:00:00,2016-09-16 13:05:54,2016-11-18 15:16:30,0.0,3.0,2016,9,Thursday
+162,Rafael Kessler,kessler1982@gmail.com,BIOMOLTRIP,-,Swiss,2,dia,7,1,2016-09-28 19:37:37,2016-09-30 03:00:00,2016-09-29 17:57:54,2016-11-01 16:45:13,0.0,1.0,2016,9,Wednesday
+163,Guilhermina /Susiane,susiane.piovezan@gmail.com,Usuário Externo,UFPR,Swiss,20,mes,2,5,2016-10-04 14:12:39,2016-10-05 03:00:00,2016-10-04 14:16:53,2016-10-04 14:16:53,0.0,0.0,2016,10,Tuesday
+164,Rafael Luis Kessler,kessler@ibmp.org.br,Usuário Externo,LabGen,Balb/c,6,dia,30,1,2016-10-04 20:08:28,2016-10-05 03:00:00,2016-10-05 14:10:40,2016-10-05 14:10:40,0.0,0.0,2016,10,Tuesday
+165,Daniela Parada Pavoni,dppavoni@fiocruz.br,LABGEN,-,Swiss,4,mes,2,4,2016-10-13 19:01:06,2016-10-17 02:00:00,2016-10-18 15:50:38,2016-12-19 12:42:13,4.0,3.0,2016,10,Thursday
+166,Rafael Kessler,kessler1982@gmail.com,Usuário Externo,BiomolTrip,Swiss,2,dia,1,1,2016-10-17 17:32:30,2016-10-18 02:00:00,2016-10-18 15:51:32,2016-10-18 15:51:32,0.0,0.0,2016,10,Monday
+167,Rosiane Valeriano da Silva,zane.valeriano@hotmail.com,LABREG,-,Balb/c,12,mes,1,4,2016-10-19 16:06:04,2016-11-05 02:00:00,2016-11-10 10:21:15,2017-01-02 10:45:17,21.0,16.0,2016,10,Wednesday
+168,Rosiane Valeriano da Silva,zane.valeriano@hotmail.com,LABREG,-,Balb/c,20,mes,1,28,2016-10-19 16:07:34,2016-11-15 02:00:00,2017-01-03 12:43:48,2017-06-09 14:10:26,75.0,26.0,2016,10,Wednesday
+169,CAMILA SAYURI TOMINAGA DA CUNHA,SAYURI_CAMILA@HOTMAIL.COM,LABREG,-,Swiss,3,dia,50,3,2016-10-21 18:54:44,2016-07-24 03:00:00,2016-10-24 13:43:56,2016-12-12 12:03:44,2.0,-90.0,2016,10,Friday
+170,Daniela Parada Pavoni,dppavoni@fiocruz.br,LABGEN,-,Swiss,2,mes,2,4,2016-10-24 12:43:25,2016-10-24 02:00:00,2016-10-25 18:27:39,2016-12-19 12:45:13,1.0,-1.0,2016,10,Monday
+171,Leonardo Foti,leofoti@gmail.com,Usuário Externo,IBMP,Balb/c,2,dia,3,0,2016-11-04 16:47:37,2016-11-07 02:00:00,2016-11-07 14:08:15,2016-11-07 14:08:15,2.0,2.0,2016,11,Friday
+172,Rafael Luis Kessler,kessler@ibmp.org.br,Usuário Externo,LabGen,Swiss,12,dia,20,1,2016-11-08 16:53:07,2016-11-17 02:00:00,2016-11-10 10:35:27,2016-11-10 10:35:27,1.0,8.0,2016,11,Tuesday
+173,Taissa Ricciardi Jorge,taissarj@gmail.com,Usuário Externo,ViroMol,Balb/c,3,dia,70,5,2016-11-08 17:39:19,2016-11-11 02:00:00,2016-11-10 10:24:03,2016-11-10 10:24:03,1.0,2.0,2016,11,Tuesday
+174,Rosiane Valeriano,zane.valeriano@hotmail.com,LABREG,-,Balb/c,6,dia,45,28,2016-11-09 16:32:58,2016-11-14 02:00:00,2016-11-10 10:47:35,2017-01-02 10:45:18,0.0,4.0,2016,11,Wednesday
+175,Taissa Ricciardi Jorge,taissarj@gmail.com,Usuário Externo,ViroMol,Balb/c,3,dia,70,5,2016-11-11 13:04:56,2016-11-11 02:00:00,2016-11-16 11:51:24,2016-11-16 11:51:24,4.0,-1.0,2016,11,Friday
+176,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,UFSC,S129KO,1,dia,1,0,2016-11-21 11:50:15,2016-11-21 02:00:00,2016-11-21 12:07:53,2016-11-21 12:07:53,0.0,-1.0,2016,11,Monday
+177,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,UFSC,S129WT,1,dia,1,0,2016-11-21 11:50:59,2016-11-21 02:00:00,2016-11-21 15:50:18,2016-11-21 15:50:18,0.0,-1.0,2016,11,Monday
+178,wagner nagibe,wagnernagibe@gmail.com,Usuário Externo,Institute Nagib Lab,C57BL06WT,40,dia,41,2,2016-11-22 15:08:15,2016-12-05 02:00:00,2016-11-23 12:28:39,2016-11-23 12:28:39,0.0,12.0,2016,11,Tuesday
+179,Susiane,susiane.piovezan@gmail.com,VIROMOL,-,Swiss,1,dia,41,1,2016-11-28 17:20:57,2016-11-29 02:00:00,,2016-11-28 17:38:16,,0.0,2016,11,Monday
+180,Rafael Luis Kessler,kessler@ibmp.org.br,Usuário Externo,externo,Swiss,8,dia,40,1,2016-12-05 18:18:12,2016-12-09 02:00:00,2016-12-08 16:01:19,2016-12-08 16:01:19,2.0,3.0,2016,12,Monday
+181,Leonardo Foti,leofoti@gmail.com,Usuário Externo,IBMP,Balb/c,2,dia,41,1,2016-12-05 18:40:38,2016-12-07 02:00:00,2016-12-06 14:38:58,2016-12-06 14:38:58,0.0,1.0,2016,12,Monday
+182,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,Vriromol,C57BL06WT,12,dia,30,1,2016-12-06 12:42:32,2016-12-12 02:00:00,2016-12-08 16:06:29,2016-12-08 16:06:29,2.0,5.0,2016,12,Tuesday
+183,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,Viromol,Balb/c,12,dia,30,1,2016-12-06 12:44:03,2017-01-10 02:00:00,2017-01-03 12:58:01,2017-01-03 12:58:01,28.0,34.0,2016,12,Tuesday
+184,Guilhermina Rodrigues Noleto,guinoleto@yahoo.com.br,Usuário Externo,UFPR,Swiss,15,dia,1,0,2016-12-13 11:57:07,2016-12-13 02:00:00,2016-12-13 12:26:26,2016-12-13 12:26:26,0.0,-1.0,2016,12,Tuesday
+185,Guilhermina,tania.schepainski@fiocruz.br,Usuário Externo,UFPR,Swiss,19,mes,2,1,2017-01-10 18:05:07,2017-02-01 02:00:00,2017-01-10 18:09:36,2017-01-10 18:09:36,0.0,21.0,2017,1,Tuesday
+186,Nilson Zanchin,nizanchin@fiocruz.br,LPEP,-,Balb/c,10,dia,8,6,2017-01-12 12:39:53,2017-01-23 02:00:00,2017-01-26 14:25:51,2017-04-04 19:00:58,14.0,10.0,2017,1,Thursday
+187,Giovanna Cesaro,gi_cesaro@hotmail.com,LPEP,-,Swiss,16,mes,2,4,2017-02-08 12:09:27,2017-02-20 03:00:00,2017-02-21 17:07:49,2017-05-11 11:42:58,13.0,11.0,2017,2,Wednesday
+188,Larissa Alvarenga Magalhães,malvarenga@ufpr.br,Usuário Externo,UFPR,Balb/c,4,dia,0,0,2017-02-09 02:04:38,2017-02-09 02:00:00,2017-02-09 11:50:30,2017-02-09 11:50:30,0.0,-1.0,2017,2,Thursday
+189,Diogo Kuczera,dikuczera@gmail.com,Usuário Externo,Virologia Molecular Fiocruz,S129KO,4,dia,7,1,2017-02-15 19:16:51,2017-02-15 02:00:00,2017-02-20 13:46:38,2017-02-20 13:46:38,4.0,-1.0,2017,2,Wednesday
+190,Mateus Aoki,mateus.aoki@fiocruz.br,Usuário Externo,Genomica,C3H,4,dia,30,1,2017-02-16 13:59:01,2017-02-20 03:00:00,2017-02-21 13:33:13,2017-02-21 13:33:13,4.0,3.0,2017,2,Thursday
+191,Rosiane Valeriano,zane.valeriano@hotmail.com,LABREG,-,Balb/c,20,dia,65,33,2017-02-20 18:27:15,2017-03-10 03:00:00,2017-03-02 13:25:07,2017-08-02 18:06:29,9.0,17.0,2017,2,Monday
+192,Rosiane Valeriano,zane.valeriano@hotmail.com,LABREG,-,Swiss,3,dia,15,1,2017-02-20 18:28:44,2017-03-01 03:00:00,2017-02-23 14:00:42,2017-04-20 19:22:01,2.0,8.0,2017,2,Monday
+193,Jaqueline de Oliveira Rosa,jaquedeoliveirarosa@gmail.com,BIOMOLTRIP,-,Balb/c,5,mes,2,4,2017-02-22 18:43:15,2017-02-24 03:00:00,2017-02-24 11:31:15,2017-04-26 16:58:53,1.0,1.0,2017,2,Wednesday
+194,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,UFSC,Balb/c,4,dia,60,5,2017-03-01 17:17:33,2017-03-03 03:00:00,2017-03-02 13:29:20,2017-03-02 13:29:20,0.0,1.0,2017,3,Wednesday
+195,Ana Luiza Pamplona Mosimann,analuizamosimann@gmail.com,Usuário Externo,Instituto Carlos Chagas,Balb/c,4,dia,59,5,2017-03-13 20:41:13,2017-03-21 03:00:00,2017-03-21 18:00:16,2017-03-21 18:00:16,7.0,7.0,2017,3,Monday
+196,Phileno Pinge Filho,pingefilho@uel.br,Usuário Externo,UEL,C57BL06WT,35,dia,0,0,2017-03-16 19:27:53,2017-03-20 03:00:00,2017-03-20 18:33:02,2017-03-20 18:33:02,3.0,3.0,2017,3,Thursday
+197,Ana Carolina,carolavk@gmail.com,Usuário Externo,Labreg,C57BL06WT,5,dia,14,1,2017-03-22 19:18:57,2017-03-30 03:00:00,2017-03-23 12:19:44,2017-03-23 12:19:44,0.0,7.0,2017,3,Wednesday
+198,Rosiane,zane.valeriano@hotmail.com,Usuário Externo,REG,Swiss,3,mes,1,1,2017-03-23 18:43:59,2017-03-24 03:00:00,2017-03-28 12:13:53,2017-03-28 12:13:53,4.0,0.0,2017,3,Thursday
+199,Ana Carolina Andrade Vitor Kayano,carolavk@gmail.com,LABREG,-,C57BL/6,21,dia,21,15,2017-04-04 18:42:39,2017-06-20 03:00:00,2017-07-28 13:31:46,2017-08-04 18:02:25,114.0,76.0,2017,4,Tuesday
+200,Anna Caroline Muller,caarol.12@gmail.com,BIOMOLTRIP,-,Balb/c,4,mes,2,4,2017-04-07 16:22:26,2017-04-14 03:00:00,2017-04-11 12:42:36,2017-06-07 19:00:58,3.0,6.0,2017,4,Friday
+201,Bruno Moisés de Matos,brunomoisesdematos@gmail.com,LPEP,-,Swiss,8,mes,2,4,2017-04-07 18:40:03,2017-04-25 03:00:00,2017-04-11 12:10:21,2017-05-23 17:09:15,3.0,17.0,2017,4,Friday
+202,Teste 1,pereira.liviah@gmail.com,Usuário Externo,Biotério,Balb/c,5,dia,1,1,2017-04-12 13:25:27,2017-04-17 03:00:00,2017-04-12 14:04:46,2017-04-12 14:04:46,0.0,4.0,2017,4,Wednesday
+203,Tania,tania.schepainski@fiocruz.br,Usuário Externo,BIOT TESTE,Balb/c,1,dia,2,1,2017-04-12 14:00:28,2017-04-12 03:00:00,2017-04-12 14:03:10,2017-04-12 14:03:10,0.0,-1.0,2017,4,Wednesday
+204,Halisson Tesseroli Miot,halissontm@gmail.com,LABREG,-,Balb/c,6,mes,1,3,2017-04-18 17:18:59,2017-04-20 03:00:00,2017-04-19 14:06:30,2017-06-20 16:39:21,0.0,1.0,2017,4,Tuesday
+205,Lívia H. G. Pereira,pereira.liviah@gmail.com,Usuário Externo,Biotério,Swiss,8,mes,2,4,2017-05-08 19:20:08,2017-05-09 03:00:00,2017-05-09 12:56:21,2017-05-09 12:56:21,0.0,0.0,2017,5,Monday
+206,Leticia Adejani Laibida,leticia.laibida@gmail.com,BIOMOLTRIP,-,Swiss,4,mes,2,4,2017-05-31 19:38:23,2017-06-05 03:00:00,2017-06-01 13:36:46,2017-07-27 18:09:29,0.0,4.0,2017,5,Wednesday
+207,Anna Caroline Gogola Muller,caarol.12@gmail.com,BIOMOLTRIP,-,Balb/c,4,mes,2,4,2017-06-01 19:06:07,2017-06-09 03:00:00,2017-06-05 13:59:19,2017-08-02 18:06:03,3.0,7.0,2017,6,Thursday
+208,Anna Caroline Gogola Muller,caarol.12@gmail.com,BIOMOLTRIP,-,Balb/c,4,mes,2,4,2017-06-01 19:06:14,2017-06-09 03:00:00,,2017-06-05 13:26:39,,7.0,2017,6,Thursday
+209,Anna Caroline Gogola Muller,caarol.12@gmail.com,BIOMOLTRIP,-,Balb/c,4,mes,2,4,2017-06-01 19:06:22,2017-06-09 03:00:00,,2017-06-05 13:27:45,,7.0,2017,6,Thursday
+210,Anna Caroline Gogola Muller,caarol.12@gmail.com,BIOMOLTRIP,-,Balb/c,4,mes,2,4,2017-06-01 19:06:30,2017-06-09 03:00:00,,2017-06-05 13:27:34,,7.0,2017,6,Thursday
+211,Anna Caroline Gogola Muller,caarol.12@gmail.com,BIOMOLTRIP,-,Balb/c,4,mes,2,4,2017-06-01 19:06:37,2017-06-09 03:00:00,,2017-06-05 13:27:24,,7.0,2017,6,Thursday
+212,Anna Caroline Gogola Muller,caarol.12@gmail.com,BIOMOLTRIP,-,Balb/c,4,mes,2,4,2017-06-01 19:06:44,2017-06-09 03:00:00,,2017-06-05 13:27:06,,7.0,2017,6,Thursday
+213,Rosiane Valeriano da Silva,zane.valeriano@hotmail.com,LABREG,-,Balb/c,10,dia,45,5,2017-06-08 19:19:07,2017-06-12 03:00:00,,2017-06-08 19:35:58,,3.0,2017,6,Thursday
+214,Rosiane Valeriano da Silva,zane.valeriano@hotmail.com,LABREG,-,Balb/c,10,dia,45,5,2017-06-08 19:19:14,2017-06-12 03:00:00,2017-06-12 16:42:59,2017-08-02 17:59:16,3.0,3.0,2017,6,Thursday
+215,Rosiane Valeriano da Silva,zane.valeriano@hotmail.com,LABREG,-,Balb/c,10,dia,45,5,2017-06-08 19:19:55,2017-06-12 03:00:00,2017-06-12 16:44:18,2017-08-02 17:58:20,3.0,3.0,2017,6,Thursday
+216,Rosiane Valeriano da Silva,zane.valeriano@hotmail.com,LABREG,-,Balb/c,10,dia,45,5,2017-06-08 19:20:37,2017-06-12 03:00:00,2017-06-12 16:45:29,2017-08-02 17:59:17,3.0,3.0,2017,6,Thursday
+217,Rosiane Valeriano da Silva,zane.valeriano@hotmail.com,LABREG,-,Balb/c,6,dia,45,5,2017-06-08 19:21:30,2017-06-12 03:00:00,2017-06-12 16:46:40,2017-08-02 17:59:17,3.0,3.0,2017,6,Thursday
+218,Bruna Luiza Lange,brullange@gmail.com,BIOMOLTRIP,-,Balb/c,4,mes,2,4,2017-06-09 13:11:29,2017-06-16 03:00:00,2017-06-13 14:14:45,2017-08-17 17:39:34,4.0,6.0,2017,6,Friday
+219,Guilherme Ferreira Silveira,gfsilveira@gmail.com,VIROMOL,-,Swiss-1,6,dia,5,1,2017-06-12 17:53:07,2017-06-13 03:00:00,2017-06-13 17:09:15,2017-06-20 16:45:49,0.0,0.0,2017,6,Monday
+220,Nathalia Cavalheiro Auwerter,nathalia.auwerter@hotmail.com,VIROMOL,ICC-FIOCRUZ,Balb/c,4,mes,3,5,2017-06-23 14:09:15,2017-06-25 03:00:00,2017-06-26 14:08:07,2017-06-26 14:08:07,2.0,1.0,2017,6,Friday
+221,Nathalia Cavalheiro Auwerter,nathalia.auwerter@hotmail.com,VIROMOL,ICC-FIOCRUZ,Balb/c,4,mes,3,5,2017-06-23 14:09:21,2017-06-25 03:00:00,,2017-06-23 18:34:53,,1.0,2017,6,Friday
+222,Daniela de almeida cabrini,,Usuário Externo,UFPR,C57BL/6,43,dia,1,1,2017-06-29 14:47:37,2022-03-01 03:00:00,2017-06-29 16:31:27,2017-06-29 16:31:27,0.0,1705.0,2017,6,Thursday
+223,Daniela de almeida cabrini,Cabrini@ufpr.br,Usuário Externo,Ufpr,C57BL/6,43,dia,1,1,2017-07-05 14:12:37,2017-05-22 03:00:00,,2017-07-06 11:32:26,,-45.0,2017,7,Wednesday
+224,Guilermina Rodrigues Noleto,quinoleto@yahoo.com.br,Usuário Externo,UFPR,Swiss,37,dia,1,1,2017-07-07 00:07:33,2017-07-10 03:00:00,2017-07-07 11:59:08,2017-07-07 11:59:08,0.0,3.0,2017,7,Friday
+225,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,UNiversidade Federal do Parana,C57BL/6,40,dia,1,1,2017-07-17 17:30:11,2017-07-31 03:00:00,2017-07-28 13:25:06,2017-07-28 13:25:06,10.0,13.0,2017,7,Monday
+226,Letusa Albrecht,letusaa@gmail.com,LABREG,-,C57BL/6,3,dia,7,1,2017-07-21 17:43:35,2017-07-21 03:00:00,2017-07-28 13:39:04,2017-08-04 18:00:51,6.0,-1.0,2017,7,Friday
+227,Jimena Ferreira da Costa,virtualjimena5151@hotmail.com,LABREG,-,Swiss,3,mes,2,4,2017-07-21 18:49:27,2017-07-24 03:00:00,2017-07-27 13:02:59,2017-09-22 19:16:46,5.0,2.0,2017,7,Friday
+228,Jimena Ferreira da Costa,virtualjimena5151@hotmail.com,LABREG,-,Swiss,3,mes,2,4,2017-07-21 18:49:33,2017-07-24 03:00:00,,2017-07-25 17:13:08,,2.0,2017,7,Friday
+229,Rosiane Valeriano da Silva,zane.valeriano@hotmail.com,LABREG,-,Swiss,3,dia,3,1,2017-07-24 12:06:40,2017-07-31 03:00:00,2017-07-27 13:05:41,2017-08-02 18:06:03,3.0,6.0,2017,7,Monday
+230,Lucca Pietro Camillo dos Santos,luccacamillo@gmail.com,LPEP,-,Swiss,4,mes,2,4,2017-07-31 21:04:46,2017-08-14 03:00:00,2017-08-01 12:41:13,2017-10-04 11:27:37,0.0,13.0,2017,7,Monday
+231,Tania,,Usuário Externo,UFPR,Swiss,26,dia,1,1,2017-08-01 17:02:27,2017-08-01 03:00:00,,2017-08-01 17:18:39,,-1.0,2017,8,Tuesday
+232,Guilhermina,,Usuário Externo,UFPR,Swiss,26,dia,1,1,2017-08-01 17:19:09,2017-08-01 03:00:00,2017-08-01 17:21:21,2017-08-01 17:21:21,0.0,-1.0,2017,8,Tuesday
+233,Anna Caroline Gogola Muller,caarol.12@gmail.com,BIOMOLTRIP,-,Swiss,4,mes,2,4,2017-08-15 17:43:21,2017-08-18 03:00:00,2017-08-17 12:52:27,2017-10-10 18:19:53,1.0,2.0,2017,8,Tuesday
+234,Jaqueline de Oliveira Rosa,jaquedeoliveirarosa@gmail.com,BIOMOLTRIP,-,Swiss,6,mes,2,4,2017-08-15 17:44:11,2017-08-18 03:00:00,2017-08-17 12:52:26,2017-10-10 18:19:54,1.0,2.0,2017,8,Tuesday
+235,Leticia Adejani Laibida,leticia_laibida@yahoo.com.br,BIOMOLTRIP,-,Swiss,4,mes,2,4,2017-08-15 17:45:45,2017-08-21 03:00:00,2017-08-17 12:59:40,2017-10-10 18:19:54,1.0,5.0,2017,8,Tuesday
+236,Leticia Adejani Laibida,leticia_laibida@yahoo.com.br,BIOMOLTRIP,-,Swiss,2,mes,2,4,2017-08-15 17:46:23,2017-08-21 03:00:00,2017-08-17 12:59:40,2017-10-10 18:19:54,1.0,5.0,2017,8,Tuesday
+237,Tania,teste@tania.com.br,LABREG,-,Swiss,5,mes,1,1,2017-08-15 17:59:23,2017-08-18 03:00:00,,2017-08-15 18:24:29,,2.0,2017,8,Tuesday
+238,Tania TESTE,taniarsbio@gmail.com,LABREG,-,Swiss,10,dia,1,1,2017-08-16 17:44:18,2017-08-17 03:00:00,2017-08-16 17:45:16,2017-08-21 13:04:30,0.0,0.0,2017,8,Wednesday
+239,Daniela Cabrini,gio.mazzarotto@gmail.com,Usuário Externo,UFPR,C57BL/6,22,dia,15,1,2017-08-23 19:19:05,2017-08-23 03:00:00,2017-08-24 12:34:57,2017-08-24 12:34:57,0.0,-1.0,2017,8,Wednesday
+240,Ana Beatriz Lung Enembreck da Silva,iungbeatriz@gmail.com,LABREG,-,Swiss-2,12,dia,2,5,2017-09-05 16:40:09,2017-09-11 03:00:00,2017-09-06 12:36:39,2017-10-30 18:22:29,0.0,5.0,2017,9,Tuesday
+241,Bruna Luiza Lange,brullange@gmail.com,BIOMOLTRIP,-,Swiss,4,mes,2,4,2017-09-13 12:50:08,2017-09-15 03:00:00,2017-09-15 11:42:51,2017-10-30 18:21:41,1.0,1.0,2017,9,Wednesday
+247,Universidade Federal do Rio de Janeiro,,Usuário Externo,Universidade Federal do Rio de Janeiro,S129WT,10,dia,1,1,2017-10-11 11:23:38,2017-10-11 03:00:00,2017-10-11 19:05:08,2017-10-11 19:05:08,0.0,-1.0,2017,10,Wednesday
+242,Guilhermina Rodrigues Noleto,guilhermina@ufpr.br,Usuário Externo,Universidade Federal do Paraná,Swiss,29,dia,1,1,2017-09-19 17:32:55,2017-09-19 03:00:00,2017-09-19 17:35:32,2017-09-19 17:35:32,0.0,-1.0,2017,9,Tuesday
+243,Giovanny,gio.mazzarotto@gmail.com,Usuário Externo,EXTERNO,Balb/c,1,dia,1,1,2017-10-11 11:15:40,2017-10-11 03:00:00,2017-10-11 11:52:26,2017-10-11 11:52:26,0.0,-1.0,2017,10,Wednesday
+244,Giovanny,gio.mazzarotto@gmail.com,Usuário Externo,Externo,Swiss,1,dia,1,1,2017-10-11 11:16:26,2017-10-11 03:00:00,2017-10-11 11:51:53,2017-10-11 11:51:53,0.0,-1.0,2017,10,Wednesday
+245,Universidade Federal do Rio de Janeiro,,Usuário Externo,Universidade Federal do Rio de Janeiro,Balb/c,10,dia,1,1,2017-10-11 11:17:16,2017-10-11 03:00:00,2017-10-11 19:32:02,2017-10-11 19:32:02,0.0,-1.0,2017,10,Wednesday
+246,Universidade Federal do Rio de Janeiro,,Usuário Externo,Universidade Federal do Rio de Janeiro,C57BL/6,10,dia,1,1,2017-10-11 11:17:38,2017-10-11 03:00:00,2017-10-11 19:30:26,2017-10-11 19:30:26,0.0,-1.0,2017,10,Wednesday
+248,Universidade Federal do Rio de Janeiro,,Usuário Externo,Universidade Federal do Rio de Janeiro,Swiss,50,dia,1,1,2017-10-11 11:25:38,2017-10-11 03:00:00,2017-10-11 12:47:19,2017-10-11 12:47:19,0.0,-1.0,2017,10,Wednesday
+249,Universidade Federal do Rio de Janeiro,,Usuário Externo,Universidade Federal do Rio de Janeiro,C3H,10,dia,1,1,2017-10-17 15:34:05,2017-10-17 02:00:00,2017-10-17 15:36:12,2017-10-17 15:36:12,0.0,-1.0,2017,10,Tuesday
+250,Leticia Adejani Laibida,leticia_laibida@yahoo.com.br,BIOMOLTRIP,-,Balb/c,1,mes,2,4,2017-10-20 15:50:36,2017-10-24 02:00:00,2017-10-24 12:26:39,2018-01-23 17:15:41,3.0,3.0,2017,10,Friday
+251,Leticia Adejani Laibida,leticia_laibida@yahoo.com.br,BIOMOLTRIP,-,Balb/c,2,mes,2,4,2017-10-20 15:52:07,2017-10-24 02:00:00,2017-10-24 12:32:29,2018-01-23 17:15:42,3.0,3.0,2017,10,Friday
+252,Bruna Lange,brullange@gmail.com,BIOMOLTRIP,-,Balb/c,3,mes,2,4,2017-10-23 15:53:32,2017-10-24 02:00:00,2017-10-24 12:23:34,2017-12-19 18:49:09,0.0,0.0,2017,10,Monday
+253,Fabiano Figueiredo,fabianocamposicc@gmail.com,Usuário Externo,LABCET,Swiss,1,dia,1,1,2017-10-23 18:18:03,2017-10-24 02:00:00,2017-10-24 11:40:23,2017-10-24 11:40:23,0.0,0.0,2017,10,Monday
+254,Anna Caroline Gogola Muller,caarol.12@gmail.com,BIOMOLTRIP,-,Balb/c,3,mes,2,4,2017-10-25 15:02:12,2017-10-31 02:00:00,2017-10-26 16:18:50,2018-01-23 17:15:42,1.0,5.0,2017,10,Wednesday
+255,Kamille Schmitt,kami.schmitt@gmail.com,BIOMOLTRIP,-,Balb/c,3,mes,2,4,2017-10-25 16:17:30,2017-10-27 02:00:00,2017-10-26 16:21:06,2018-02-19 12:17:45,1.0,1.0,2017,10,Wednesday
+256,Kamille Schmitt,kami.schmitt@gmail.com,BIOMOLTRIP,-,Balb/c,3,mes,2,4,2017-10-25 16:17:30,2017-10-27 02:00:00,2017-10-30 11:56:29,2018-03-07 13:19:06,4.0,1.0,2017,10,Wednesday
+257,Guilhermina Rodrigues Noleto,guinoleto@yahoo.com.br,Usuário Externo,UFPR,Swiss,49,dia,1,1,2017-11-22 18:34:02,2017-11-22 02:00:00,2017-11-22 18:37:33,2017-11-22 18:37:33,0.0,-1.0,2017,11,Wednesday
+258,Letusa Albrecht,letusaa@gmail.com,LABREG,-,Balb/c,3,dia,45,3,2017-11-27 14:30:06,2017-12-04 02:00:00,2017-11-30 11:20:40,2018-01-23 17:15:42,2.0,6.0,2017,11,Monday
+259,Rafael Borges Rosa,gio.mazzarotto@gmail.com,Usuário Externo,FIOCRUZ - Centro de Pesquisa Aggeu Magalhães,S129KO,10,dia,1,1,2017-12-11 12:52:32,2017-12-11 02:00:00,2017-12-11 12:54:19,2017-12-11 12:54:19,0.0,-1.0,2017,12,Monday
+260,Ana Angelica Steil,aasteil@univali.br,Usuário Externo,UNIVALI,Balb/c,71,dia,1,1,2017-12-21 11:26:01,2018-01-17 02:00:00,2018-01-18 13:49:06,2018-01-18 13:49:06,28.0,26.0,2017,12,Thursday
+261,Stelle Marcela Petris Biscaia,stellee.biscaia@gmail.com,Usuário Externo,UFPR,C57BL/6,34,dia,1,1,2017-12-21 11:30:20,2018-01-04 02:00:00,2018-01-08 13:08:41,2018-01-08 13:08:41,18.0,13.0,2017,12,Thursday
+262,Juliano Bordignon,bordignonjuliano@gmail.com,Usuário Externo,UFRJ,S129KO,25,dia,1,1,2017-12-21 11:35:26,2018-01-16 02:00:00,2018-01-18 13:49:06,2018-01-18 13:49:06,28.0,25.0,2017,12,Thursday
+263,Stelle Marcela Petris Biscaia,stellee.biscaia@gmail.com,Usuário Externo,Universidade Federal do Paraná,C57BL/6,4,dia,1,1,2018-01-08 13:02:14,2018-01-08 02:00:00,2018-01-08 13:08:41,2018-01-08 13:08:41,0.0,-1.0,2018,1,Monday
+264,Stelle Marcela Petris Biscaia,stellee.biscaia@gmail.com,Usuário Externo,UFPR,C57BL/6,20,dia,1,1,2018-01-18 16:39:24,2018-01-22 02:00:00,2018-01-25 16:53:53,2018-01-25 16:53:53,7.0,3.0,2018,1,Thursday
+265,Daniela Cabrini,cabrini@ufpr.br,Usuário Externo,UFPR,C57BL/6,56,dia,1,1,2018-01-23 17:01:51,2018-01-23 02:00:00,2018-01-23 17:07:35,2018-01-23 17:07:35,0.0,-1.0,2018,1,Tuesday
+266,Gisele Picchi,giselepicchi@gmail.com,BIOMOLTRIP,-,Balb/c,2,mes,2,5,2018-02-09 13:49:44,2018-02-09 02:00:00,2018-02-15 13:44:03,2018-04-25 12:20:44,5.0,-1.0,2018,2,Friday
+267,Gisele Picchi,giselepicchi@gmail.com,BIOMOLTRIP,-,Swiss-2,2,mes,2,5,2018-02-09 13:51:53,2018-02-09 02:00:00,2018-02-15 13:45:51,2018-04-25 12:20:44,5.0,-1.0,2018,2,Friday
+268,Fabiano Borges Figueiredo,fabiano.figueiredo@fiocruz.br,Usuário Externo,UFPR,Balb/c,2,dia,1,1,2018-02-15 13:26:57,2018-02-19 03:00:00,,2018-02-19 12:20:41,,3.0,2018,2,Thursday
+269,Jimena Ferreira da Costa,virtualjimena5151@hotmail.com,LABREG,-,Swiss-2,3,mes,2,4,2018-02-20 15:58:45,2018-03-05 03:00:00,2018-02-27 12:36:28,2018-04-20 17:19:27,6.0,12.0,2018,2,Tuesday
+270,Stellee Biscaia,stellee.biscaia@gmail.com,Usuário Externo,UFPR,C57BL/6,20,dia,1,1,2018-02-21 14:21:22,2018-02-21 03:00:00,2018-02-21 14:22:49,2018-02-21 14:22:49,0.0,-1.0,2018,2,Wednesday
+271,Gilmara Solano Miranda,gilmara@ufpr.br,Usuário Externo,Universidade Federal do Paraná,Swiss,56,dia,1,1,2018-02-26 12:30:05,2018-02-27 03:00:00,2018-02-28 18:52:17,2018-02-28 18:52:17,2.0,0.0,2018,2,Monday
+272,Fabiano Borges Figueiredo,fabiano.figueiredo@fiocruz.br,Usuário Externo,UFPR,Balb/c,2,dia,1,1,2018-03-05 12:51:31,2018-03-06 03:00:00,2018-03-05 13:46:48,2018-03-05 13:46:48,0.0,0.0,2018,3,Monday
+273,Larissa Lalli,larissalalli92@gmail.com,LABREG,ICC,Swiss-2,3,mes,2,4,2018-03-05 21:02:49,2018-03-12 03:00:00,,2018-03-07 16:30:42,,6.0,2018,3,Monday
+274,Max Ingberman,max@imunova.com.br,Usuário Externo,Immunova,Balb/c,27,dia,1,1,2018-03-06 13:21:03,2018-03-06 03:00:00,2018-03-08 18:16:42,2018-03-08 18:16:42,2.0,-1.0,2018,3,Tuesday
+275,Larissa Lalli,larissalalli92@gmail.com,LABREG,-,Swiss-2,3,mes,2,4,2018-03-07 14:41:10,2018-03-12 03:00:00,2018-03-08 12:27:44,2018-05-04 13:21:20,0.0,4.0,2018,3,Wednesday
+276,Fabiano Borges Figueiredo,fabiano.figueiredo@fiocruz.br,Usuário Externo,ufpr,Swiss,2,dia,1,1,2018-03-09 16:07:16,2018-03-13 03:00:00,2018-03-13 11:44:27,2018-03-13 11:44:27,3.0,3.0,2018,3,Friday
+277,Claudia Duarte dos Santos,clsantos@fiocruz.br,VIROMOL,-,Balb/c,10,dia,9,1,2018-03-09 16:48:32,2018-03-09 03:00:00,2018-03-22 12:07:24,2018-03-22 12:12:09,12.0,-1.0,2018,3,Friday
+278,Claudia Duarte dos Santos,clsantos@fiocruz.br,VIROMOL,-,Swiss-1,52,dia,21,1,2018-03-09 17:00:50,2018-03-09 03:00:00,2018-03-22 12:06:33,2018-03-22 12:12:09,12.0,-1.0,2018,3,Friday
+279,Ligia Gomes Miyazato,ligiamiyazato@gmail.com,Usuário Externo,UFSM,Swiss,48,dia,1,1,2018-03-21 18:43:01,2018-04-05 03:00:00,2018-04-05 17:56:48,2018-04-05 17:56:48,14.0,14.0,2018,3,Wednesday
+280,Andrea Senff Ribeiro,senffribeiro@gmail.com,Usuário Externo,UFPR,C57BL/6,38,dia,1,1,2018-04-06 14:24:46,2018-04-20 03:00:00,2018-04-20 12:49:37,2018-04-20 12:49:37,13.0,13.0,2018,4,Friday
+281,Gabriela Xavier Schneider,gabrielaxavier13@gmail.com,Usuário Externo,UFPR,Balb/c,12,dia,1,1,2018-04-09 20:11:01,2018-04-10 03:00:00,2018-04-10 17:05:35,2018-04-10 17:05:35,0.0,0.0,2018,4,Monday
+282,Stelle Biscaia,stellee.biscaia@gmail.com,Usuário Externo,Universidade Federal do Paraná,C57BL/6,37,dia,1,1,2018-04-10 18:02:25,2018-05-03 03:00:00,2018-05-04 18:10:16,2018-05-04 18:10:16,24.0,22.0,2018,4,Tuesday
+283,Fabiano Borges Figueiredo,fabiano.figueiredo@fiocruz.br,Usuário Externo,UFPR,Swiss,2,dia,1,1,2018-04-16 20:09:30,2018-04-17 03:00:00,,2018-04-17 12:02:41,,0.0,2018,4,Monday
+284,Caroline de Moraes de Siqueira,Carol.moraes.siqueira@gmail.com,LABREG,-,Swiss-2,3,dia,45,3,2018-04-18 10:53:08,2018-04-23 03:00:00,2018-04-19 13:57:54,2018-06-21 15:19:35,1.0,4.0,2018,4,Wednesday
+285,Eloise Slompo,eloguerra@gmail.com,LPEP,-,Balb/c,20,dia,14,14,2018-04-20 19:43:46,2018-05-11 03:00:00,,2018-05-02 17:01:52,,20.0,2018,4,Friday
+286,Eloise Slompo,eloguerra@gmail.com,LPEP,-,Balb/c,2,dia,14,1,2018-04-24 13:32:00,2018-04-24 03:00:00,2018-04-24 13:33:02,2018-05-17 19:38:08,0.0,-1.0,2018,4,Tuesday
+287,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,Balb/c,3,mes,2,5,2018-04-26 13:22:58,2018-04-27 03:00:00,2018-04-26 17:03:08,2018-06-28 17:47:35,0.0,0.0,2018,4,Thursday
+288,Gabriela,gabrielaxavier13@gmail.com,Usuário Externo,UFPR,Balb/c,4,dia,1,1,2018-04-27 12:07:35,2018-04-27 03:00:00,2018-04-27 12:08:38,2018-04-27 12:08:38,0.0,-1.0,2018,4,Friday
+289,Eloise Pavão Guerra Slompo,eloguerra@gmail.com,LPEP,-,Balb/c,14,dia,9,14,2018-05-02 12:48:22,2018-05-11 03:00:00,2018-05-08 12:10:38,2018-05-28 12:21:03,5.0,8.0,2018,5,Wednesday
+290,Eloise Pavão Guerra Slompo,eloguerra@gmail.com,LPEP,-,Balb/c,20,dia,9,14,2018-05-02 12:48:58,2018-06-20 03:00:00,2018-06-14 13:27:00,2018-07-02 18:58:16,43.0,48.0,2018,5,Wednesday
+291,Kamille Schmitt Pereira,kami.schmitt@gmail.com,BIOMOLTRIP,-,Balb/c,5,mes,2,4,2018-05-03 18:46:39,2018-05-07 03:00:00,,2018-05-07 18:33:25,,3.0,2018,5,Thursday
+292,Kamille Schmitt Pereira,kami.schmitt@gmail.com,BIOMOLTRIP,-,Swiss-2,6,mes,2,4,2018-05-07 11:14:15,2018-05-08 03:00:00,2018-05-18 12:54:12,2018-07-26 14:18:56,11.0,0.0,2018,5,Monday
+293,Andreia Akemi Suzukawa,andreia.suzukawa@fiocruz.br,VIROMOL,-,Swiss-1,16,dia,15,1,2018-05-09 14:48:40,2018-06-04 03:00:00,2018-05-30 13:48:42,2018-06-28 17:47:35,20.0,25.0,2018,5,Wednesday
+294,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,Balb/c,3,mes,2,5,2018-05-16 19:49:36,2018-05-18 03:00:00,2018-05-17 13:59:51,2018-06-28 17:47:34,0.0,1.0,2018,5,Wednesday
+295,JAQUELINE DE OLIVEIRA ROSA,jaquedeoliveirarosa@gmail.com,BIOMOLTRIP,-,Balb/c,6,mes,2,4,2018-05-22 23:10:03,2018-05-23 03:00:00,,2018-05-24 12:11:33,,0.0,2018,5,Tuesday
+296,JAQUELINE DE OLIVEIRA ROSA,jaquedeoliveirarosa@gmail.com,BIOMOLTRIP,-,Swiss-2,6,mes,2,4,2018-05-23 19:00:08,2018-05-23 03:00:00,2018-05-29 14:37:25,2018-07-23 17:22:39,5.0,-1.0,2018,5,Wednesday
+297,Stellee Biscaia,stellee.biscaia@gmail.com,Usuário Externo,UFPR,C57BL/6,60,dia,1,1,2018-06-06 13:20:43,2018-06-06 03:00:00,2018-06-06 13:32:33,2018-06-06 13:32:33,0.0,-1.0,2018,6,Wednesday
+298,Gabriela Xavier,gabrielaxavier13@gmail.com,Usuário Externo,UFPR,Balb/c,5,dia,1,1,2018-06-06 13:22:33,2018-06-14 03:00:00,2018-06-14 12:05:22,2018-06-14 12:05:22,7.0,7.0,2018,6,Wednesday
+299,Bernardo Papini Gabiatti (orientação Prof. Nilson Zanchin/Profa. Fabiola Holetz),bgabiatti@gmail.com,LABREG,-,Balb/c,3,mes,5,5,2018-06-19 17:44:40,2018-06-25 03:00:00,2018-07-25 16:23:13,2018-09-26 12:10:17,35.0,5.0,2018,6,Tuesday
+300,Kamille Schmitt Pereira,kami.schmitt@gmail.com,BIOMOLTRIP,-,Balb/c,4,mes,2,4,2018-06-26 17:44:06,2018-06-27 03:00:00,2018-07-05 15:38:32,2018-08-29 19:19:34,8.0,0.0,2018,6,Tuesday
+301,Diogo Kuczerwa,diogokuczera@hotmail.com,VIROMOL,-,S129KO,24,dia,1,1,2018-06-26 19:17:35,2018-07-03 03:00:00,2018-07-31 13:16:32,2018-08-20 12:45:38,34.0,6.0,2018,6,Tuesday
+302,Ana Angélica,aasteil@univali.br,Usuário Externo,Univali,Balb/c,15,dia,1,1,2018-07-04 13:11:34,1999-12-01 02:00:00,2018-07-17 12:38:11,2018-07-17 12:38:11,12.0,-6791.0,2018,7,Wednesday
+303,Ana Luiza Pamplona Mosimann,analuizamosimann@gmail.com,VIROMOL,-,Balb/c,4,dia,60,5,2018-07-19 13:23:13,2018-07-19 03:00:00,,2018-07-19 13:49:36,,-1.0,2018,7,Thursday
+304,Camila Zanluca,camihhh@gmail.com,VIROMOL,-,Balb/c,4,mes,2,5,2018-07-31 13:01:57,2018-08-02 03:00:00,2018-07-31 13:37:11,2018-09-26 12:13:29,0.0,1.0,2018,7,Tuesday
+305,Andrea Ribeiro,senffribeiro@gmail.com,Usuário Externo,UfPR,C57BL/6,30,dia,1,1,2018-08-02 13:48:39,2018-08-03 03:00:00,2018-08-07 13:40:27,2018-08-07 13:40:27,4.0,0.0,2018,8,Thursday
+306,Leonardo Foti,leofoti@gmail.com,LABGEN,-,Balb/c,38,dia,3,1,2018-08-07 13:28:28,2018-08-20 03:00:00,2018-08-14 17:10:43,2018-09-26 12:35:18,7.0,12.0,2018,8,Tuesday
+307,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,AG129,24,dia,21,1,2018-08-13 14:23:00,2018-08-20 03:00:00,,2018-10-02 14:43:57,,6.0,2018,8,Monday
+308,Camila Zanluca,camila.zanluca@fiocruz.br,VIROMOL,-,Balb/c,3,mes,3,5,2018-08-20 21:30:19,2018-08-23 03:00:00,2018-08-24 19:01:03,2018-11-05 12:43:17,3.0,2.0,2018,8,Monday
+309,Ciro Alberto de Oliveira Ribeiro,ciro@ufpr.br,Usuário Externo,UFPR,C57BL/6,50,dia,1,1,2018-08-21 11:48:07,2018-08-21 03:00:00,2018-08-21 13:05:35,2018-08-21 13:05:35,0.0,-1.0,2018,8,Tuesday
+310,Ciro Alberto de Oliveira Ribeiro,ciro@ufpr.br,Usuário Externo,UFPR,C57BL/6,11,dia,1,1,2018-08-21 17:45:23,2018-08-21 03:00:00,2018-08-21 17:46:17,2018-08-21 17:46:17,0.0,-1.0,2018,8,Tuesday
+311,Lígia,ligiamiyazato@gmail.com,Usuário Externo,Universidade Federal de Santa Maria - UFSM,Balb/c,30,dia,1,1,2018-08-29 16:28:10,2018-09-06 03:00:00,2018-09-06 11:38:03,2018-09-06 11:38:03,7.0,7.0,2018,8,Wednesday
+312,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,Balb/c,4,mes,2,5,2018-08-31 14:48:47,2018-09-03 03:00:00,2018-09-04 18:01:15,2018-11-05 12:43:17,4.0,2.0,2018,8,Friday
+313,Fabiano Borges Figueiredo,fabiano.figueiredo@fiocruz.br,LBC,-,Balb/c,12,dia,20,1,2018-09-04 20:09:28,2018-09-06 03:00:00,2018-09-06 11:40:18,2018-10-11 17:57:42,1.0,1.0,2018,9,Tuesday
+314,Leonardo Foti,leofoti@gmail.com,LABREG,-,Balb/c,40,dia,1,1,2018-09-28 16:11:02,2018-09-28 03:00:00,2018-10-02 14:45:49,2018-11-08 17:15:32,3.0,-1.0,2018,9,Friday
+315,Gabriela Xavier Schneider,gabrielaxavier13@gmail.com,Usuário Externo,UFPR,Balb/c,6,dia,1,1,2018-10-02 11:03:48,2018-10-02 03:00:00,2018-10-02 14:50:14,2018-10-02 14:50:14,0.0,-1.0,2018,10,Tuesday
+316,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,AG129,10,dia,21,1,2018-10-02 12:49:12,2018-10-02 03:00:00,,2018-10-02 14:44:06,,-1.0,2018,10,Tuesday
+317,Leonardo Foti,leofoti@gmail.com,LABREG,-,Balb/c,34,dia,1,1,2018-10-02 14:55:12,2018-10-02 03:00:00,2018-10-02 17:43:04,2018-11-08 17:15:33,0.0,-1.0,2018,10,Tuesday
+318,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,S129KO,10,dia,1,1,2018-10-02 18:59:12,2018-10-02 03:00:00,2018-10-02 19:01:41,2018-10-10 13:45:48,0.0,-1.0,2018,10,Tuesday
+319,Eloise P. G. Slompo,eloguerra@gmail.com,LPEP,-,Balb/c,20,dia,9,14,2018-10-03 15:59:36,2018-11-19 02:00:00,2018-11-06 11:16:15,2018-12-27 10:30:18,33.0,46.0,2018,10,Wednesday
+320,Ana Angélica Steil,aasteil@univali.br,Usuário Externo,UNIVALI,Balb/c,50,dia,1,4,2018-10-17 19:09:45,2019-01-23 02:00:00,2019-01-24 12:43:39,2019-01-24 12:43:39,98.0,97.0,2018,10,Wednesday
+321,Aline Miranda Cristal,aline.micristal@gmail.com,Usuário Externo,UFPR - Biologia Celular,C57BL/6,30,dia,35,10,2018-10-30 23:54:26,2018-11-14 02:00:00,2018-11-14 11:30:15,2018-11-14 11:30:15,14.0,14.0,2018,10,Tuesday
+322,Beatriz Borges,beatrizsborges@hotmail.com,LBC,-,Balb/c,7,mes,6,1,2018-11-05 14:04:23,2018-11-06 02:00:00,2018-11-05 18:30:35,2019-03-18 15:26:34,0.0,0.0,2018,11,Monday
+323,Aline Miranda Cristal,aline.micristal@gmail.com,Usuário Externo,UFPR - Biologia Celular,C57BL/6,30,dia,35,10,2018-11-09 01:07:32,2018-11-14 02:00:00,2018-11-14 11:45:29,2018-11-14 11:45:29,5.0,5.0,2018,11,Friday
+324,Eloise Slompo,eloguerra@gmail.com,LPEP,-,Balb/c,3,mes,2,1,2018-11-09 18:02:39,2018-11-19 02:00:00,2018-11-09 18:04:03,2018-12-27 10:32:31,0.0,9.0,2018,11,Friday
+325,Vanete Thomaz Soccol,vaneetsoccol@gmail.com,Usuário Externo,UFPR,Balb/c,5,dia,5,1,2018-11-10 18:50:49,2018-11-12 02:00:00,2018-11-13 15:56:55,2018-11-13 15:56:55,2.0,1.0,2018,11,Saturday
+326,Universidade Federal da Fronteira Sul,cladis.lutinski@uffs.edu.br,Usuário Externo,UNiversidade Federal da Fronteira Sul,Balb/c,60,dia,1,1,2018-11-12 15:30:27,2018-11-20 02:00:00,2018-11-22 13:42:55,2018-11-22 13:42:55,9.0,7.0,2018,11,Monday
+327,Universidade Federal da Fronteira Sul,cladis.lutinski@uffs.edu.br,Usuário Externo,Universidade Federal da Fronteira Sul,Swiss,60,dia,1,1,2018-11-12 15:31:12,2018-11-20 02:00:00,2018-11-22 14:00:46,2018-11-22 14:00:46,9.0,7.0,2018,11,Monday
+328,Letusa Albrecht (Luiz Fernando Cardoso Garcia),letusaa@gmail.com,LABREG,-,Balb/c,3,dia,60,3,2018-11-14 15:52:27,2018-11-19 02:00:00,2018-11-29 11:37:49,2019-01-14 12:30:30,14.0,4.0,2018,11,Wednesday
+329,Stelle Biscaia,stellee.biscaia@gmail.com,Usuário Externo,UFPR,C57BL/6,4,dia,1,1,2018-11-14 15:54:04,2018-11-14 02:00:00,2018-11-14 15:55:19,2018-11-14 15:55:19,0.0,-1.0,2018,11,Wednesday
+330,Gustavo Gonçalves,gustavogonsalves@live.com,LBC,-,Balb/c,7,mes,3,3,2018-11-19 17:13:53,2018-11-19 02:00:00,2018-11-22 13:42:55,2019-05-22 19:15:14,2.0,-1.0,2018,11,Monday
+331,Flavia Souza Morini,bioflavia@gmail.com,LABGEN,-,Swiss-2,5,dia,30,4,2018-11-21 17:49:19,2018-11-22 02:00:00,,2018-11-23 18:05:56,,0.0,2018,11,Wednesday
+332,Leonardo Foti,leofoti@gmail.com,LABGEN,0,Balb/c,40,dia,60,1,2018-11-22 13:19:44,2018-12-03 02:00:00,2018-11-26 16:13:12,2018-11-26 16:13:12,4.0,10.0,2018,11,Thursday
+333,Cladis Lurinski,cladis.lutinski@uffs.edu.br,Usuário Externo,Universidade da Fronteira sul,Balb/c,30,dia,1,1,2018-11-22 14:21:35,2018-11-22 02:00:00,2018-11-22 14:48:45,2018-11-22 14:48:45,0.0,-1.0,2018,11,Thursday
+334,Cladis Lutinski,cladis.lutinski@uffs.edu.br,Usuário Externo,Universidade da Fronteira sul,Swiss,58,dia,1,1,2018-11-22 14:23:49,2018-11-22 02:00:00,2018-11-22 17:08:06,2018-11-22 17:08:06,0.0,-1.0,2018,11,Thursday
+335,Gustavo Gonçalves,gustavogonsalves@live.com,LBC,-,Balb/c,4,dia,1,1,2018-11-23 18:39:15,2018-11-23 02:00:00,2018-11-23 18:39:56,2019-05-22 19:15:14,0.0,-1.0,2018,11,Friday
+336,Vanete Thomaz Soccol,vanetesoccol@gmail.com,Usuário Externo,UFPR,Balb/c,70,mes,3,3,2018-12-05 16:25:35,2019-02-28 03:00:00,2019-02-28 12:55:11,2019-02-28 12:55:11,84.0,84.0,2018,12,Wednesday
+337,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,Balb/c,2,mes,2,5,2018-12-07 13:09:04,2018-12-13 02:00:00,2018-12-11 11:33:55,2019-02-12 11:12:01,3.0,5.0,2018,12,Friday
+338,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,Balb/c,2,mes,2,5,2018-12-07 13:09:16,2018-12-13 02:00:00,,2018-12-07 13:21:09,,5.0,2018,12,Friday
+339,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,Balb/c,2,mes,2,5,2018-12-07 13:09:28,2018-12-13 02:00:00,,2018-12-07 13:20:46,,5.0,2018,12,Friday
+340,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,Balb/c,2,mes,2,5,2018-12-07 13:09:40,2018-12-13 02:00:00,,2018-12-07 13:20:22,,5.0,2018,12,Friday
+341,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,Balb/c,2,mes,2,5,2018-12-07 13:09:52,2018-12-13 02:00:00,,2018-12-07 13:19:11,,5.0,2018,12,Friday
+342,Beatriz Borges,beatrizsborges@hotmail.com,LBC,-,Balb/c,6,mes,6,1,2018-12-17 13:44:24,2018-12-20 02:00:00,2018-12-19 12:31:47,2019-03-18 15:26:01,1.0,2.0,2018,12,Monday
+343,Beatriz Borges,beatrizsborges@hotmail.com,LBC,-,Balb/c,6,mes,6,1,2018-12-17 13:44:36,2018-12-20 02:00:00,,2018-12-17 17:01:05,,2.0,2018,12,Monday
+344,Beatriz Borges,beatrizsborges@hotmail.com,LBC,-,Balb/c,6,mes,6,1,2018-12-17 13:44:48,2018-12-20 02:00:00,,2018-12-17 17:00:53,,2.0,2018,12,Monday
+345,Jaqueline de Oliveira Rosa,jaquedeoliveirarosa@gmail.com,BIOMOLTRIP,-,Balb/c,8,mes,2,4,2018-12-19 13:23:30,2018-12-19 02:00:00,2018-12-21 13:12:41,2019-02-21 19:02:40,1.0,-1.0,2018,12,Wednesday
+346,Jaqueline de Oliveira Rosa,jaquedeoliveirarosa@gmail.com,BIOMOLTRIP,-,Balb/c,8,mes,2,4,2018-12-19 13:23:42,2018-12-19 02:00:00,,2018-12-21 12:31:39,,-1.0,2018,12,Wednesday
+347,Ana Angélica Steil,aasteil@univali.br,Usuário Externo,UNIVALI,Balb/c,14,dia,1,1,2019-01-02 10:44:17,2019-01-23 02:00:00,2019-01-24 12:43:40,2019-01-24 12:43:40,22.0,20.0,2019,1,Wednesday
+348,Ana Angélica Steil,aasteil@univali.br,Usuário Externo,UNIVALI,Balb/c,14,dia,1,1,2019-01-02 10:44:29,2019-01-23 02:00:00,,2019-01-02 10:45:35,,20.0,2019,1,Wednesday
+349,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,C57BL/6,30,dia,60,1,2019-01-09 12:23:50,2019-02-18 03:00:00,,2019-01-24 16:57:38,,39.0,2019,1,Wednesday
+350,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,C57BL/6,30,dia,60,1,2019-01-09 12:24:02,2019-02-18 03:00:00,2019-02-18 13:17:43,2019-02-18 13:17:43,40.0,39.0,2019,1,Wednesday
+351,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,Swiss,10,dia,60,1,2019-01-09 12:24:45,2019-02-18 03:00:00,2019-02-18 13:21:36,2019-02-18 13:21:36,40.0,39.0,2019,1,Wednesday
+352,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,Swiss,10,dia,60,1,2019-01-09 12:24:57,2019-02-18 03:00:00,,2019-01-10 10:59:20,,39.0,2019,1,Wednesday
+353,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,C57BL/6,10,dia,60,1,2019-01-24 18:37:55,2019-02-18 03:00:00,2019-02-18 13:17:43,2019-02-18 13:17:43,24.0,24.0,2019,1,Thursday
+354,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,Swiss,10,dia,60,1,2019-01-24 18:38:43,2019-02-18 03:00:00,,2019-01-25 17:49:21,,24.0,2019,1,Thursday
+355,Felipe Yukio Ishikawa Fragoso,yukio.ishikawa@gmail.com,Usuário Externo,Pontifícia Universidade Católica do Paraná,Balb/c,40,mes,8,4,2019-02-04 13:22:40,2019-02-08 02:00:00,,2019-02-04 13:41:20,,3.0,2019,2,Monday
+356,Felipe Yukio Ishikawa Fragoso,yukio.ishikawa@gmail.com,Usuário Externo,Pontifícia Universidade Católica do Paraná,Balb/c,10,mes,2,1,2019-02-04 13:25:19,2019-04-19 03:00:00,2019-04-09 12:07:20,2019-04-09 12:07:20,63.0,73.0,2019,2,Monday
+357,Felipe Yukio Ishikawa Fragoso,yuklio.ishikawa@gmail.com,Usuário Externo,Pontifícia Universidade Católica do Paraná,,10,mes,2,1,2019-02-04 13:26:42,2019-06-21 03:00:00,2019-06-17 17:27:03,2019-06-17 17:27:03,133.0,136.0,2019,2,Monday
+358,Felipe Yukio Ishikawa Fragoso,yukio.ishikawa@gmail.com,Usuário Externo,Pontifícia Universidade Católica do Paraná,Balb/c,10,mes,2,1,2019-02-04 13:27:57,2019-08-23 03:00:00,,,,199.0,2019,2,Monday
+359,Felipe Yukio Ishikawa Fragoso,yukio.ishikawa@gmail.com,Usuário Externo,Pontifícia Universidade Católica do Paraná,Balb/c,10,dia,1,1,2019-02-04 13:41:01,2019-02-08 02:00:00,2019-02-08 16:30:22,2019-02-08 16:30:22,4.0,3.0,2019,2,Monday
+360,Pryscilla Fanini Wowk,pryscilla@wowk.com.br,Usuário Externo,Instituto de Biologia Molecular do Paraná,C57BL/6,150,mes,6,1,2019-02-04 18:10:21,2019-03-06 03:00:00,2019-02-05 10:49:55,2019-02-05 10:49:55,0.0,29.0,2019,2,Monday
+361,Beatriz Santana Borges,beatrizsborges@hotmail.com,LBC,-,Balb/c,15,mes,12,1,2019-02-06 12:56:50,2019-02-14 02:00:00,2019-02-08 16:22:21,,2.0,7.0,2019,2,Wednesday
+362,Andrea Senff Ribeiro,senffribeiro@gmail.com,Usuário Externo,Universidade Federal do Paraná,C57BL/6,50,dia,1,1,2019-02-06 18:29:24,2019-02-06 02:00:00,2019-02-06 18:32:33,2019-02-06 18:32:33,0.0,-1.0,2019,2,Wednesday
+363,Allan Cataneo,allancataneo1@gmail.com,VIROMOL,-,S129KO,52,dia,1,1,2019-02-08 16:36:33,2019-02-08 02:00:00,2019-02-08 16:51:12,2019-02-25 14:19:52,0.0,-1.0,2019,2,Friday
+364,Juliano Bordignon,bordignonjuliano@gmail.com,VIROMOL,-,Balb/c,2,mes,2,4,2019-02-08 16:44:06,2019-02-08 02:00:00,2019-02-08 16:45:19,2019-04-18 12:41:04,0.0,-1.0,2019,2,Friday
+366,Giovanna Zuzarte Candido,giovannadf@hotmail.com,Usuário Externo,UFPR - LABMICRO,Balb/c,15,dia,15,1,2019-02-13 17:00:32,2019-02-14 02:00:00,,2019-02-22 15:05:06,,0.0,2019,2,Wednesday
+365,Giovanna Zuzarte,giovannadf@hotmail.com,Usuário Externo,Universidade Federal do Paraná,Balb/c,15,dia,1,1,2019-02-08 16:56:41,2019-02-08 02:00:00,2019-02-08 16:58:36,2019-02-08 16:58:36,0.0,-1.0,2019,2,Friday
+367,Leonardo Foti,leofoti@gmail.com,LABGEN,-,Balb/c,40,dia,60,2,2019-02-13 17:42:08,2019-02-18 03:00:00,2019-02-20 11:47:21,2019-05-22 19:34:13,6.0,4.0,2019,2,Wednesday
+368,Leonado Foti,leofoti@gmail.com,LABGEN,-,Balb/c,40,dia,60,2,2019-02-13 17:43:10,2019-03-11 03:00:00,2019-04-30 12:37:36,,75.0,25.0,2019,2,Wednesday
+369,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,C57BL/6,40,dia,60,1,2019-02-20 17:34:41,2019-03-13 03:00:00,2019-03-11 19:34:50,2019-03-11 19:34:50,19.0,20.0,2019,2,Wednesday
+370,Beatriz Borges,biasborges@gmail.com,LBC,-,S129KO,3,mes,3,1,2019-02-21 17:49:10,2019-02-28 03:00:00,2019-02-28 13:17:56,2019-04-18 12:39:46,6.0,6.0,2019,2,Thursday
+371,Eloise Pavão Guerra Slompo,eloguerra@gmail.com,LPEP,-,Balb/c,20,dia,9,14,2019-02-22 18:18:32,2019-03-11 03:00:00,2019-03-08 12:38:16,2019-03-19 14:30:29,13.0,16.0,2019,2,Friday
+372,Allan Cataneo,allancataneo1@gmail.com,VIROMOL,-,S129KO,8,dia,14,1,2019-02-22 19:19:02,2019-02-25 03:00:00,2019-02-26 18:34:20,2019-03-11 11:34:41,3.0,2.0,2019,2,Friday
+373,Camila Zanluca,camila.zanluca@fiocruz.br,VIROMOL,-,Balb/c,3,mes,3,5,2019-03-06 16:55:03,2019-03-11 03:00:00,2019-03-08 12:48:07,2019-05-22 19:23:24,1.0,4.0,2019,3,Wednesday
+374,Pryscilla Wowk,pryscilla@wowk.com.br,Usuário Externo,IBMP,C57BL/6,110,dia,1,1,2019-03-19 11:49:04,2019-03-19 03:00:00,2019-03-19 11:56:50,2019-03-19 11:56:50,0.0,-1.0,2019,3,Tuesday
+375,Eloise Pavão Guerra Slompo,eloguerra@gmail.com,LPEP,-,Balb/c,4,dia,4,2,2019-03-19 20:22:03,2019-03-25 03:00:00,2019-03-21 12:21:29,2019-04-09 14:33:27,1.0,5.0,2019,3,Tuesday
+376,Eloise Pavão Guerra Slompo,eloguerra@gmail.com,LPEP,-,Balb/c,20,dia,9,14,2019-03-19 20:23:05,2019-04-01 03:00:00,2019-04-01 12:48:11,2019-04-09 14:33:28,12.0,12.0,2019,3,Tuesday
+377,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,C57BL/6,21,dia,90,1,2019-03-20 19:29:45,2019-04-08 03:00:00,2019-04-03 19:35:15,2019-04-03 19:35:15,14.0,18.0,2019,3,Wednesday
+378,Beatriz Borges,beatrizsborges@hotmail.com,LBC,-,Balb/c,8,mes,2,1,2019-03-21 13:04:04,2019-03-21 03:00:00,2019-03-21 13:17:02,2019-04-09 14:38:17,0.0,-1.0,2019,3,Thursday
+379,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,C57BL/6,40,dia,60,1,2019-03-25 17:12:27,2019-06-03 03:00:00,2019-04-22 19:33:19,2019-04-22 19:33:19,28.0,69.0,2019,3,Monday
+380,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,Swiss,10,dia,60,1,2019-03-25 17:13:20,2019-06-03 03:00:00,2019-04-24 12:42:38,2019-04-24 12:42:38,29.0,69.0,2019,3,Monday
+381,Silvio Sanches Veiga,lidibona@gmail.com,Usuário Externo,Universidade Federal do Paraná,Swiss,10,dia,1,1,2019-03-25 19:45:00,2019-03-28 03:00:00,2019-03-28 12:01:16,2019-03-28 12:01:16,2.0,2.0,2019,3,Monday
+382,Stelle Biscaia,stellee.biscaia@gmail.com,Usuário Externo,UFPR,C57BL/6,60,dia,1,1,2019-03-28 12:26:47,2019-03-28 03:00:00,2019-03-28 12:31:31,2019-03-28 12:31:31,0.0,-1.0,2019,3,Thursday
+383,Beatriz Borges,biasborges@gmail.com,LBC,-,Balb/c,12,mes,2,1,2019-03-29 18:35:19,2019-04-02 03:00:00,2019-04-01 12:45:32,,2.0,3.0,2019,3,Friday
+400,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,C57BL/6,12,dia,30,1,2019-05-24 17:19:38,2019-06-10 03:00:00,2019-06-13 18:06:28,2019-06-13 18:06:28,20.0,16.0,2019,5,Friday
+384,Stellee Biscaia,stellee.biscaia@gmail.com,Usuário Externo,UFPR,C57BL/6,60,dia,1,1,2019-04-03 19:22:53,2019-04-03 03:00:00,,2019-04-03 19:24:45,,-1.0,2019,4,Wednesday
+385,Andrea Senff,senffribeiro@gmail.com,Usuário Externo,UFPR,C57BL/6,50,dia,1,1,2019-04-03 19:23:46,2019-04-03 03:00:00,2019-04-03 19:28:45,2019-04-03 19:28:45,0.0,-1.0,2019,4,Wednesday
+386,Larissa M Alvarenga,lmalvarenga@gmail.com,Usuário Externo,UFPR,Balb/c,8,dia,30,1,2019-04-09 19:03:18,2019-04-12 03:00:00,2019-04-12 13:29:06,2019-04-12 13:29:06,2.0,2.0,2019,4,Tuesday
+387,Beatriz Borges,beatrizsborges@hotmail.com,LBC,-,Balb/c,4,mes,2,1,2019-04-17 21:14:02,2019-04-18 03:00:00,2019-04-23 12:43:14,,5.0,0.0,2019,4,Wednesday
+388,Beatriz Borges,biasborges@gmail.com,LBC,-,Balb/c,2,mes,2,1,2019-04-23 14:31:03,2019-04-23 03:00:00,2019-04-24 12:33:40,,0.0,-1.0,2019,4,Tuesday
+389,Vitor Valério Maffili,vitor.maffili@fiocruz.br,Usuário Externo,Fiocruz Bahia,,20,dia,1,1,2019-04-25 13:46:13,2019-04-25 03:00:00,2019-04-25 13:51:05,2019-04-25 13:51:05,0.0,-1.0,2019,4,Thursday
+390,Leonardo Foti,leofoti@gmail.com,Usuário Externo,GEN,C57BL/6,10,dia,1,1,2019-04-26 13:39:52,2019-04-29 03:00:00,2019-04-26 13:50:27,2019-04-26 13:50:27,0.0,2.0,2019,4,Friday
+391,Bruno Jacson Martynhak,brunomartynhak@gmail.com,Usuário Externo,UFPR - Departamento de Fisiologia,C57BL/6,30,dia,15,1,2019-04-29 18:36:19,2019-05-06 03:00:00,,2019-05-13 17:12:48,,6.0,2019,4,Monday
+392,Pryscilla Wowk,pryscilla@wowk.com.br,IBMP,-,DBA/1J,10,dia,1,1,2019-05-02 15:00:04,2019-05-02 03:00:00,2019-05-02 15:01:39,2019-05-22 19:13:48,0.0,-1.0,2019,5,Thursday
+393,teste,danielle.camargo@cits.br,LABCET,-,C57BL/6,1,dia,1,1,2019-05-06 18:45:16,2019-05-07 03:00:00,,2019-05-06 18:45:41,,0.0,2019,5,Monday
+394,Gabriela Xavier Schneider,gabrielaxavier13@gmail.com,Usuário Externo,UFPR - Centro Politécnico,Balb/c,12,dia,12,1,2019-05-08 19:45:06,2019-05-20 03:00:00,2019-05-15 13:37:24,2019-05-15 13:37:24,6.0,11.0,2019,5,Wednesday
+395,Andrea Senff Ribeiro,senffribeiro@gmail.com,Usuário Externo,UFPR,,50,dia,30,20,2019-05-13 13:51:43,2019-06-10 03:00:00,2019-05-31 10:57:51,2019-05-31 10:57:51,17.0,27.0,2019,5,Monday
+396,Breno Castello Branco Berião,imunova@imunova.com.br,Imunova,-,Balb/c,6,dia,65,3,2019-05-13 16:53:28,2019-05-13 03:00:00,2019-05-13 17:14:36,,0.0,-1.0,2019,5,Monday
+397,Pryscilla Wowk,pryscilla@wowk.com.br,VIROMOL,-,S129KO,35,dia,3,1,2019-05-16 16:46:22,2019-05-20 03:00:00,2019-05-17 11:50:37,2019-06-13 18:11:14,0.0,3.0,2019,5,Thursday
+398,Pryscilla Wowk,pryscilla@wowk.com.br,VIROMOL,-,S129KO,70,dia,3,1,2019-05-16 16:47:06,2019-05-28 03:00:00,2019-05-29 17:50:11,2019-06-13 18:11:14,13.0,11.0,2019,5,Thursday
+399,Gustavo Gonçalves,gustavogonsalves@live.com,LBC,-,Balb/c,3,mes,3,1,2019-05-16 16:49:48,2019-05-17 03:00:00,2019-05-16 18:27:30,,0.0,0.0,2019,5,Thursday
+401,Eloise Pavão Guerra Slompo,eloguerra@gmail.com,LPEP,-,Balb/c,20,dia,9,14,2019-05-28 14:19:00,2019-06-14 03:00:00,2019-06-05 14:03:55,,7.0,16.0,2019,5,Tuesday
+402,Guilhermina R Noleto,guinoleto@yahoo.com.br,Usuário Externo,UFPR,Balb/c,3,dia,20,1,2019-05-29 12:41:36,2019-06-03 03:00:00,2019-06-13 13:08:43,2019-06-13 13:08:43,15.0,4.0,2019,5,Wednesday
+403,Jaqueline de Oliveira Rosa,jaquedeoliveirarosa@gmail.com,BIOMOLTRIP,-,Balb/c,8,mes,2,4,2019-05-29 13:53:50,2019-06-03 03:00:00,2019-06-13 13:05:51,,14.0,4.0,2019,5,Wednesday
+404,Jaqueline de Oliveira Rosa,jaquedeoliveirarosa@gmail.com,BIOMOLTRIP,-,Balb/c,4,mes,2,4,2019-05-29 13:57:47,2019-06-03 03:00:00,2019-06-13 13:06:42,,14.0,4.0,2019,5,Wednesday
+405,Bruna Jacomel Favoreto de Souza Lima,jacomel.bruna@gmail.com,Usuário Externo,Universidade Federal do Paraná,Balb/c,8,dia,21,1,2019-06-03 18:36:32,2019-06-19 03:00:00,,2019-06-17 18:51:08,,15.0,2019,6,Monday
+407,Jaqueline de Oliveira Rosa,jaquedeoliveirarosa@gmail.com,BIOMOLTRIP,-,Balb/c,12,mes,2,4,2019-06-14 17:35:51,2019-06-14 03:00:00,,,,-1.0,2019,6,Friday
+406,Gustavo Gonçalves,gustavogonsalves@live.com,LBC,-,Balb/c,3,mes,4,5,2019-06-10 18:42:55,2019-06-14 03:00:00,2019-06-18 12:58:42,,7.0,3.0,2019,6,Monday
+408,Gisiane Gruber,gisianegruber@gmail.com,VIROMOL,-,Balb/c,3,mes,2,5,2019-06-14 17:47:37,2019-06-20 03:00:00,2019-06-17 17:31:45,,2.0,5.0,2019,6,Friday
