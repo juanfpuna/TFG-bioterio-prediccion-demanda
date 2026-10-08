@@ -1,0 +1,5 @@
+# Datos institucionales del Bioterio FCQ: no se versionan (copiar desde el Drive del proyecto)
+data/raw_fcq/*.xlsx
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

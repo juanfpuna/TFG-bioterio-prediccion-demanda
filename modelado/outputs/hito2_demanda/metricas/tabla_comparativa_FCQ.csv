@@ -1,0 +1,27 @@
+Escenario,Modelo,Estrategia,Pinball WF-CV,MAE WF-CV,R2,RMSE,MAE,MAPE %,WAPE %,Pinball,Cobertura 80 %,AUC alerta,n alerta=1,n alerta=0,Delta R2,Folds con fallback,R2>0.70,MAPE<20%,AUC>0.75,dR2<0.15
+FCQ_ventana_uso,XGBoost,solo preentrenado,12.109,32.81,-1.614,20.413,14.368,189.938,173.811,4.406,86.667,,8,2,1.179,0,No,No,n/d,No
+FCQ_ventana_uso,XGBoost,desde cero,27.361,36.059,-63.572,101.452,74.444,1910.462,900.53,20.218,53.333,,8,2,64.161,1,No,No,n/d,No
+FCQ_ventana_uso,XGBoost,fine tuning,12.792,32.998,-1.675,20.649,13.769,193.035,166.557,5.805,73.333,,8,2,1.398,1,No,No,n/d,No
+FCQ_ventana_uso,CatBoost,solo preentrenado,14.371,30.809,-0.654,16.235,12.443,158.72,150.524,4.281,26.667,,8,2,0.227,0,No,No,n/d,No
+FCQ_ventana_uso,CatBoost,desde cero,8.73,22.048,-13.185,47.551,38.392,933.277,464.415,14.032,13.333,,8,2,14.185,1,No,No,n/d,No
+FCQ_ventana_uso,CatBoost,fine tuning,14.023,29.789,-2.917,24.987,18.437,348.582,223.024,6.236,13.333,,8,2,3.197,1,No,No,n/d,No
+FCQ_ventana_uso,LightGBM,solo preentrenado,13.317,34.482,-2.196,22.571,14.411,177.619,174.322,4.586,73.333,,8,2,1.655,0,No,No,n/d,No
+FCQ_ventana_uso,LightGBM,desde cero,18.141,46.591,-664.275,325.641,223.27,7132.624,2700.848,73.676,6.667,,8,2,665.234,1,No,No,n/d,No
+FCQ_ventana_uso,LightGBM,fine tuning,10.45,28.716,-12.175,45.825,31.427,784.847,380.163,10.098,66.667,,8,2,12.307,1,No,No,n/d,No
+FCQ_ventana_uso,LSTM,solo preentrenado,11.698,34.866,-0.383,14.845,10.751,208.548,130.057,4.399,86.667,,8,2,0.077,0,No,No,n/d,Si
+FCQ_ventana_uso,LSTM,desde cero,13.655,32.964,-0.516,15.543,12.13,288.519,146.728,7.172,60.0,,8,2,0.135,1,No,No,n/d,Si
+FCQ_ventana_uso,LSTM,fine tuning,10.835,35.303,-0.045,12.908,9.627,169.829,116.459,4.639,86.667,,8,2,-0.299,1,No,No,n/d,Si
+FCQ_ventana_uso,Naive (cuantil 6 meses),linea base,10.857,25.056,-2.258,22.787,15.267,363.887,184.677,6.119,73.333,,8,2,1.934,0,No,No,n/d,No
+FCQ_ventana_completa,XGBoost,solo preentrenado,6.742,19.529,-0.902,3.853,1.432,99.779,303.161,0.828,88.889,,9,0,0.702,0,No,No,n/d,No
+FCQ_ventana_completa,XGBoost,desde cero,25.16,35.592,-0.116,2.951,1.064,97.13,225.296,0.536,88.889,,9,0,0.371,0,No,No,n/d,No
+FCQ_ventana_completa,XGBoost,fine tuning,6.935,19.605,-0.593,3.527,1.24,100.0,262.596,0.704,75.0,,9,0,0.638,0,No,No,n/d,No
+FCQ_ventana_completa,CatBoost,solo preentrenado,7.128,17.457,-0.865,3.815,2.54,100.0,537.949,1.168,19.444,,9,0,0.752,0,No,No,n/d,No
+FCQ_ventana_completa,CatBoost,desde cero,10.899,24.952,-2.832,5.469,2.53,100.0,535.739,1.074,50.0,,9,0,3.824,0,No,No,n/d,No
+FCQ_ventana_completa,CatBoost,fine tuning,7.105,18.654,-1.094,4.043,2.329,100.0,493.123,1.044,50.0,,9,0,1.371,0,No,No,n/d,No
+FCQ_ventana_completa,LightGBM,solo preentrenado,6.815,19.016,-0.301,3.187,1.061,99.46,224.726,0.789,88.889,,9,0,0.016,0,No,No,n/d,Si
+FCQ_ventana_completa,LightGBM,desde cero,33.01,81.061,-2.49,5.219,2.16,100.0,457.44,0.85,86.111,,9,0,3.318,0,No,No,n/d,No
+FCQ_ventana_completa,LightGBM,fine tuning,7.215,21.687,-0.697,3.64,1.556,100.0,329.549,1.209,83.333,,9,0,0.832,0,No,No,n/d,No
+FCQ_ventana_completa,LSTM,solo preentrenado,6.402,17.606,-0.901,3.852,1.814,93.953,384.139,0.663,88.889,,9,0,0.856,0,No,No,n/d,No
+FCQ_ventana_completa,LSTM,desde cero,10.437,21.368,-0.508,3.431,1.308,100.0,277.039,0.647,88.889,,9,0,0.468,0,No,No,n/d,No
+FCQ_ventana_completa,LSTM,fine tuning,6.05,15.243,-0.296,3.18,1.071,99.006,226.845,0.555,97.222,,9,0,0.226,0,No,No,n/d,No
+FCQ_ventana_completa,Naive (cuantil 6 meses),linea base,7.273,17.907,-0.165,3.015,0.847,100.0,179.412,0.419,97.222,,9,0,0.006,0,No,No,n/d,Si

@@ -1,0 +1,15 @@
+Modelo,Estrategia,R2,RMSE,MAE,MAPE %,WAPE %,AUC-ROC,n alerta=1,n alerta=0,Delta R2,RMSE WF-CV,MAE WF-CV,R2>0.70,MAPE<20%,AUC>0.75,dR2<0.15
+XGBoost (ref.),solo preentrenado,-0.097,15.475,6.277,70.297,110.235,,8,1,-0.586,27.988,20.922,No,No,n/d,Si
+XGBoost (ref.),desde cero,-0.08,15.36,6.744,95.32,118.44,,8,1,1.08,25.004,18.236,No,No,n/d,No
+XGBoost (ref.),fine tuning,-0.103,15.52,6.42,74.307,112.744,,8,1,0.328,37.528,27.118,No,No,n/d,No
+CatBoost,solo preentrenado,-0.101,15.505,7.05,67.021,123.809,,8,1,-0.342,25.306,20.868,No,No,n/d,Si
+CatBoost,desde cero,-0.081,15.368,6.669,86.214,117.119,,8,1,1.081,22.073,15.933,No,No,n/d,No
+CatBoost,fine tuning,-0.108,15.552,6.983,74.781,122.636,,8,1,0.358,28.896,23.129,No,No,n/d,No
+LightGBM,solo preentrenado,-0.085,15.393,6.461,70.419,113.465,,8,1,-0.514,25.782,20.063,No,No,n/d,Si
+LightGBM,desde cero,-0.067,15.263,6.767,96.033,118.843,,8,1,1.008,31.223,21.032,No,No,n/d,No
+LightGBM,fine tuning,-0.098,15.487,6.545,72.084,114.929,,8,1,0.285,30.153,21.802,No,No,n/d,No
+LSTM,solo preentrenado,-0.067,15.265,7.074,67.432,124.23,,8,1,0.014,21.575,17.39,No,No,n/d,Si
+LSTM,desde cero,-0.121,15.646,6.171,93.924,108.369,,8,1,0.037,24.599,19.556,No,No,n/d,Si
+LSTM,fine tuning,-0.11,15.572,6.25,89.927,109.758,,8,1,0.096,22.878,17.423,No,No,n/d,Si
+Naive (media 6m),linea base,-0.193,16.141,9.606,75.271,168.699,,8,1,0.024,24.098,20.827,No,No,n/d,Si
+Naive (mes anterior),linea base,-1.102,21.428,10.472,150.573,183.902,,8,1,0.489,24.188,16.204,No,No,n/d,No

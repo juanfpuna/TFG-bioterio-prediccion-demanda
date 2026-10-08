@@ -1,0 +1,14 @@
+{
+  "bcm_filas": 275,
+  "bcm_dev": 135,
+  "bcm_holdout": 140,
+  "bcm_meses": 55,
+  "bcm_umbral_alerta": 0.4440868865647627,
+  "fcq_filas": 69,
+  "fcq_dev": 33,
+  "fcq_holdout": 36,
+  "fcq_meses": 23,
+  "fcq_umbral_alerta": 0.8807947019867549,
+  "bcm_corte_holdout": "2017-02-01",
+  "fcq_corte_holdout": "2025-07-01"
+}

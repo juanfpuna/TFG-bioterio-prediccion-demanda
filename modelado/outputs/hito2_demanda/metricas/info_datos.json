@@ -1,0 +1,40 @@
+{
+  "BCM": {
+    "filas": 280,
+    "dev": 140,
+    "holdout": 140,
+    "meses": 56,
+    "inicio": "2014-10-01",
+    "corte_holdout": "2017-02-01",
+    "fin": "2019-05-01",
+    "pct_meses_cero_holdout": 14.285714285714285
+  },
+  "FCQ_ventana_uso": {
+    "filas": 30,
+    "dev": 15,
+    "holdout": 15,
+    "meses": 10,
+    "inicio": "2024-07-01",
+    "corte_holdout": "2024-12-01",
+    "fin": "2025-04-01",
+    "pct_meses_cero_holdout": 46.666666666666664
+  },
+  "FCQ_ventana_completa": {
+    "filas": 72,
+    "dev": 36,
+    "holdout": 36,
+    "meses": 24,
+    "inicio": "2024-07-01",
+    "corte_holdout": "2025-07-01",
+    "fin": "2026-06-01",
+    "pct_meses_cero_holdout": 97.22222222222221
+  },
+  "horizonte_meses": 2,
+  "cuantiles": [
+    0.1,
+    0.3,
+    0.5,
+    0.7,
+    0.9
+  ]
+}
