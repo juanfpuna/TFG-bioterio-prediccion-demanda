@@ -1,0 +1,8 @@
+﻿,Registros,Animales,Tratamiento
+Entregas (forn) vinculadas a un pedido,1334,4614.0,100% de las entregas; cuentan como demanda
+Pedidos con al menos una entrega forn,326,4852.0,Ya contados como entrega: se sumaban dos veces; ahora no se suman
+Pedidos sin entrega registrada,73,898.0,"Duplicados, pruebas o no atendidos: no se suman"
+"Descartes por uso ""para acasalamento""",75,129.0,Van a reproducción: no cuentan (INCLUIR_REPRODUCCION = False)
+Sexajes (sex),6016,20846.0,Movimiento interno: nunca cuenta como demanda
+Descartes por uso de animales ya entregados,280,1134.0,Ya contados en la entrega: no se suman
+Descartes por uso sin entrega previa,204,752.0,Cuentan como demanda

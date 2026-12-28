@@ -1,0 +1,5 @@
+﻿,Alerta del modelo,Alerta siempre positiva,"Alerta del modelo, sin casos triviales"
+Verdaderos positivos,52,56,52
+Falsos positivos,3,7,2
+Falsos negativos,4,0,4
+Verdaderos negativos,4,0,3

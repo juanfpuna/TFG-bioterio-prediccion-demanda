@@ -1,0 +1,13 @@
+﻿,Registros,Animales,Tratamiento
+Nacimientos,1786,14940.0,Entrada: producción
+Inserciones,656,2297.0,Entrada: carga inicial e ingresos manuales
+Entregas a protocolos,1318,4551.0,Salida: uso en investigación
+Descartes por uso sin entrega previa,204,752.0,Salida: uso en investigación
+Descarte zootécnico,1104,3632.0,Salida: descarte sin uso
+Mortalidad y salud,288,1662.0,Salida: descarte sin uso
+Entrega a zoológico,68,179.0,Salida: descarte sin uso
+Control sanitario,40,118.0,Salida: descarte sin uso
+Descartes para apareamiento,75,129.0,Salida: reproducción (uso interno)
+Error de registro,191,931.0,Salida no clasificada
+Sin motivo,18,85.0,Salida no clasificada
+Descartes de animales ya entregados,355,1347.0,No se cuentan: ya salieron con la entrega
