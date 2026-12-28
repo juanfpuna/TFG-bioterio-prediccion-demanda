@@ -1,0 +1,14 @@
+﻿,Valor
+AUC-ROC,0.9056122448979592
+AUC-ROC sin meses con 0 nacimientos,0.8839285714285714
+Precisión,0.9454545454545454
+Sensibilidad,0.9285714285714286
+F1,0.9369369369369369
+Prevalencia de sobreproducción,0.8888888888888888
+Exactitud,0.8888888888888888
+Especificidad,0.5714285714285714
+Exactitud balanceada,0.75
+F1 de una alerta siempre positiva,0.9411764705882353
+Casos,63.0
+Casos con nacimientos previos,61.0
+Con nacimientos previos y sobreproducción,56.0

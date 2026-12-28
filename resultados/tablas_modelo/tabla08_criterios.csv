@@ -1,0 +1,7 @@
+﻿,Resultado (Ensamble + ajuste por cepa),¿Cumple?
+"R² > 0,70","0,063",No
+"ΔR² (train − test) < 0,15","-0,034",Sí
+MAPE (referencia; excluye los meses con demanda 0),"97,4 %",Sin umbral
+WAPE < 20 %,"82,9 %",No
+WAPE del total del bioterio,"49,1 %",Sin umbral
+Sesgo neto,"-205 animales (-9,1 %)",Sin umbral
